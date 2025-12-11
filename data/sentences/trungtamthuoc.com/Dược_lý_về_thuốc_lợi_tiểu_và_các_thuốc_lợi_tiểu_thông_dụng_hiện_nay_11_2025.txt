@@ -1,0 +1,754 @@
+dược lý về thuốc lợi tiểu và các thuốc lợi tiểu thông dụng hiện nay 11/2025
+
+cập nhật lần cuối:
+thứ hai, 06/10/2025 15:00 ch
+, 8 phút đọc
+nếu phát hiện nội dung không chính xác, vui lòng phản hồi thông tin cho chúng tôi
+tại đây
+trungtamthuoc.com
+- từ lâu, các thuốc lợi tiểu đã được sử dụng rất nhiều trong các phác đồ điều trị bệnh cao huyết áp, các chứng phù ở bệnh tim mạch.
+vậy thuốc lợi tiểu có những nhóm thuốc nào?
+cơ chế tác dụng ra sao?
+hãy cùng chúng tôi tìm hiểu qua bài viết dưới đây nhé!
+1
+thuốc lợi tiểu có tác dụng gì?
+thuốc lợi tiểu là một trong những nhóm thuốc được ứng dụng rất rộng rãi trên lâm sàng.
+chúng được định nghĩa là thuốc thúc đẩy quá trình bài tiết nước và chất điện giải (chủ yếu là na+) qua thận, do đó làm tăng tốc độ dòng tiểu và thể tích nước tiểu.
+vì vậy, thuốc lợi tiểu thường được sử dụng để điều trị phù nề (do các bệnh về tim, gan, thận,...),
+tăng huyết áp
+và suy tim.
+2
+phân loại thuốc lợi tiểu
+thông thường, thuốc lợi tiểu bao gồm 5 loại: thuốc lợi tiểu thiazid, thuốc lợi tiểu quai, thuốc lợi tiểu giữ kali, thuốc lợi tiểu thẩm thấu và thuốc ức chế carbonic anhydrase.
+tùy vào mục đích phân loại mà các thuốc này được đưa vào các nhóm khác nhau.
+phân loại theo vị trí và cơ chế tác dụng:
+thuốc lợi tiểu thiazid: ống lượn xa
+thuốc lợi tiểu quai:  nhánh lên dày quai henle
+thuốc lợi tiểu giữ kali: ống lượn xa và ống góp
+thuốc lợi tiểu thẩm thấu: ống lượn gần, nhánh xuống mỏng quai henle, ống góp
+thuốc ức chế carbonic anhydrase: ống lượn gần
+phân loại theo mục đích điều trị:
+thuốc lợi tiểu giảm k+ máu: thuốc lợi tiểu thiazid, thuốc lợi tiểu quai, thuốc ức chế carbonic anhydrase
+thuốc lợi tiểu giữ k+ máu: thuốc lợi tiểu chẹn kênh
+natri
+và thuốc đối kháng với thụ thể mineralocorticoid (thuốc kháng aldosteron)
+ngoài ra còn các thuốc lợi tiểu thẩm thấu
+bên cạnh đó, theo nhiều nghiên cứu gần đây cho thấy các thuốc đối kháng thụ thể vasopressin-2 hoặc thuốc ức chế sglt2 cũng có tác dụng lợi tiểu nhưng không được đưa vào nhóm dược lý.
+ngoài ra, trong tự nhiên có rất nhiều vị thuốc dược liệu có tác dụng lợi tiểu, như: kim tiền thảo, bông mã đề, râu ngô,...
+sinh lý lọc cầu thận
+3
+dược lý các thuốc lợi tiểu
+3.1 thuốc ức chế carbonic anhydrase (acetazolamide, dorzolamide,...)
+3.1.1 dược động học
+thuốc hấp thu tốt và nhanh qua đường tiêu hóa.
+thuốc liên kết tương đối mạnh với enzym carbonic anhydrase (ca) nên tại các mô có chứa enzym này (đặc biệt trong hồng cầu và vỏ thận) thì nồng độ thuốc đạt giá trị tương đối cao.
+bên cạnh đó, khoảng 95% phân tử thuốc liên kết với protein huyết tương.
+trong dịch của mắt và trong sữa mẹ cũng phát hiện một hàm lượng thuốc nhất định.
+thuốc được đào thải qua thận dưới dạng hoạt còn hoạt tính với thời gian bán thải từ 3 - 6 giờ.
+3.1.2 tác dụng dược lý và cơ chế
+cơ chế hoạt động của enzyme ca tại ống lượn gần
+trong tế bào ống thận, enzyme carbonic anhydrase (ca) xúc tác cho việc giải phóng ion h+ theo phản ứng sau:
+phản ứng giải phóng h+
+sau khi được giải phóng, ion h+ sẽ được bài xuất vào trong lòng ống thận và trao đổi với ion na+, từ đó ion na+ được tái hấp thu.
+khi enzyme ca bị ức chế, phản ứng giải phóng h+ từ h2co3 cũng bị ức chế dẫn đến số lượng ion h+ trong các tế bào biểu mô ống lượn gần giảm hoặc không được giải phóng, vì vậy mà ion na+ cũng giảm hoặc không được tái hấp thu, mà được thải ra ngoài nước tiểu, quá trình này kéo theo nước nên có tác dụng lợi tiểu.
+bên cạnh đó, quá trình này còn có sự tranh chấp bài xuất giữa h+ và k+ nên khi thiếu h+ thì k+ tăng thải trừ và hạn chế chuyển nh3 thành nh4+.
+như vậy, thuốc ức chế ca làm tăng thải trừ các loại ion k+, na+ và hco3- qua nước tiểu và làm giảm lượng ion k+ trong máu.
+nếu dùng thuốc kéo dài có thể gây nhiễm toan chuyển hóa do đào thải quá mức hco3- vào trong nước tiểu.
+sự toan chuyển hóa sau khi dùng thuốc được cho là có tác dụng trong điều trị
+bệnh động kinh
+.
+tuy nhiên theo một số nghiên cứu khác, tác dụng ức chế lên enzym ca trong não của thuốc có thể dẫn đến tăng áp lực co2, giảm dẫn truyền thần kinh và giải phóng
+adrenalin
+, những yếu tố này cũng có thể có liên quan đến cơ chế điều trị động kinh của thuốc.
+ngoài ra, enzyme ca cũng được phát hiện trên dây thần kinh trung ương và mắt nên khi sử dụng các thuốc này còn có tác tác dụng làm giảm tiết dịch ở mắt, giảm tạo dịch não tủy ở thần kinh trung ương.
+do đó, người ta thường sử dụng các thuốc này để điều trị bệnh
+tăng nhãn áp
+và các chứng động kinh hơn là tác dụng lợi tiểu.
+3.1.3 chỉ định
+điều trị phù với nguyên nhân từ các bệnh tim, gan hay thận,...
+dùng trong trường hợp bệnh nhân có tăng nhãn áp
+điều trị tình trạng nhiễm base chuyển hóa mạn sau khi dùng thuốc làm tăng đào thải base.
+dùng trong điều trị động kinh
+3.1.4 chống chỉ định
+nhiễm acid do thận hay tăng clo huyết vô căn.
+đối với các bệnh lý tim phổi mạn tính, bệnh nhân có chức năng gan, thận suy giảm hoặc mắc bệnh addison
+trường hợp bị mất hoặc rối cân bằng điện giải, đặc biệt là hạ kali hay natri huyết
+thận trọng: với những đối tượng có sỏi tiết niệu hoăc mẫn cảm với các dẫn xuất của sulfamid
+3.1.5 tác dụng không mong muốn
+gây rối loạn điện giải: hạ k+ và nhiễm toan chuyển hóa
+nguy cơ dẫn đến sỏi thận do làm tăng đào thải ion ca2+ và phosphate niệu
+thuốc có thể làm rối loạn hoạt động của thần kinh trung ương (đặc biệt trên những đối tượng bị xơ gan) và có thể là nguyên nhân của biến chứng não gan
+các biểu hiện của quá mẫn/dị ứng: sốt, phát ban hoặc tổn thương thận giống như khi sử dụng các dẫn xuất của sulfamid
+3.1.6 tương tác thuốc
+kali
+máu có thể bị thải trừ quá mức khi sử dụng đồng thời với các thuốc lợi tiểu, corticosteroid (glucocorticoid, mineralocorticoid), corticotropin và amphotericin b.
+tác dụng
+hạ đường huyết
+có thể bị giảm khi sử dụng đồng thời với các thuốc điều trị đái tháo đường bao gồm thuốc sử dụng đường uống và insulin
+sử dụng cùng với lithi dẫn đến tăng thải trừ chất này nên cần theo dõi đáp ứng khi điều trị.
+acetazolamid sử dụng cùng với các barbiturat, carbamazepin,
+phenytoin
+, primidone có thể dẫn tới nhuyễn xương
+làm tăng độc tính của digitalis và có thể gây tử vong do loạn nhịp tim khi sử dụng kết hợp với acetazolamide do làm hạ kali huyết
+3.1.7 chế phẩm và liều dùng
+một số chế phẩm thuộc nhóm thuốc ức chế enzyme ca
+acetazolamide
+(diamox, acetazolamide pharmedic…):
+trên lâm sàng, thuốc có chứa hoạt chất acetazolamide thường được sử dụng nhiều nhất.
+biệt dược gốc nổi tiếng của acetazolamide là diamox do sanofi sản xuất, hàm lượng diamox là 250mg có giá bán khoảng 220.000đ/100 viên.
+nếu diamox hết, bạn có thể tham khảo thuốc acetazolamid pharmedic với hoạt chất và hàm lượng tương tự, giá bán trên trị trường khoảng 130.000đ/100 viên.
+liều dùng:
+lợi tiểu: 250mg - 500mg/ngày x 1 lần/ngày
+chữa tăng nhãn áp: 250mg/lần x 1-4 lần/ngày
+ngoài ra, nhóm thuốc ức chế carbonic anhydrase còn có một số hoạt chất khác như:
+dorzolamide (trusopt,...)
+methazolamide (neptazane, glauctabs, glaumetax,...)
+3.2 thuốc lợi tiểu thiazid (hydrochlorothiazide, chlorothiazide,...)
+3.2.1 dược động học
+hầu hết các thiazid đều có khả năng hấp thu tốt trong ống tiêu hóa, nhưng ở mức độ khác nhau.
+thông thường, tác dụng của thuốc xuất hiện sau khi uống 1 giờ.
+hydrochlorothiazide
+và chlorothiazide duy trì tác dụng trong 6-12 giờ, trong khi  chlorthalidone có thời gian tác dụng kéo dài từ 48-72 giờ.
+thuốc đi qua được hàng rào rau thai và sữa mẹ.
+các thuốc trong nhóm đều được thải trừ qua thận.
+trong quá trình bài tiết tại thận, có sự cạnh tranh giữa các phân tử thuốc với acid uric do đó làm giảm bài xuất acid uric qua nước tiểu.
+3.2.2 tác dụng dược lý và cơ chế
+cơ chế tái hấp thu na+ và cl- tại ống lượn xa
+các thuốc lợi tiểu thiazid hoạt động tại các ống lượn xa và có tác dụng ức chế hệ thống đồng vận chuyển na+/cl-, dẫn đến làm tăng sự bài tiết ion na+ và cl-, quá trình này kéo theo nước gây lợi tiểu.
+bên cạnh đó, các thuốc này cũng làm giảm hoạt tính của enzym ca dẫn đến làm tăng bài tiết ion hco3- vào nước tiểu, tuy nhiên tác dụng này không đủ mạnh để làm thay đổi ph nước tiểu hay gây ra toan chuyển hóa.
+sự cạnh tranh giữa các phân tử thuốc với acid uric làm giảm bài xuất acid uric qua nước tiểu, do đó dùng nhóm thuốc lợi tiểu thiazid lâu ngày có thể làm nặng thêm tình trạng gout.
+ngoài ra, thuốc còn làm tăng tái hấp thu ca2+ ở ống lượn xa nên có thể dùng để phòng sỏi thận trong trường hợp tăng calci niệu.
+3.2.3 chỉ định
+hiệu quả trong điều trị tăng huyết áp (thường phối hợp với các loại thuốc huyết áp khác như thuốc chẹn kênh
+canxi
+(amlodipin,...), thuốc ức chế men chuyển (enalapril,…))
+điều trị trong trường hợp tăng canxi niệu không rõ nguyên nhân (phòng sỏi thận)
+điều trị phù có nguyên nhân từ các bệnh lý như suy tim, gan, thận, hoặc do sử dụng  corticosteroid, estrogen.
+3.2.4 chống chỉ định
+trường hợp bệnh nhân
+xơ gan
+có tình trạng hạ k+ huyết (mục đích để đề phòng hôn mê gan).
+thuốc lợi tiểu thiazid sẽ làm tăng độc tính của các hoạt chất trong nhóm digitalis do đó không sử dụng kết hợp 2 loại thuốc này.
+bệnh nhân mắc bệnh gout hoặc suy gan/suy thận nặng.
+3.2.5 tác dụng không mong muốn
+dùng lâu dài dẫn đến rối loạn điện giải (cụ thể: giảm số lượng ion na+, k+, mg2+ và tăng ion ca2+ trong máu) dẫn đến các biểu hiện: buồn nôn, nhức đầu, chuột rút, mệt mỏi.
+nhiễm base chuyển hóa.
+rối loạn chuyển hóa dẫn đến mắc một số bệnh hoặc làm nặng thêm tình trạng bệnh, cụ thể: có thể dẫn đến bệnh gout hoặc làm bệnh nặng thêm do làm tăng acid uric máu; ức chế tiết
+insulin
+và làm tăng giải phóng catecholamin nên làm tăng
+glucose
+máu là nguyên nhân làm nặng thêm bệnh đái đường.
+thuốc có thể gây dị ứng: sốt, phát ban, mẩn đỏ,...
+3.2.6 tương tác thuốc
+dưới đây là một số tương tác bất lợi khi sử dụng đồng thời thuốc lợi tiểu thiazid với các thuốc sau:
+hạ huyết áp thế đứng có thể xuất hiện khi sử dụng đồng thời với rượu, barbiturat hoặc thuốc ngủ gây nghiện.
+giảm hiệu quả điều trị của thuốc điều trị đái tháo đường (đường uống và insulin)
+sử dụng cùng với các thuốc hạ huyết áp khác dẫn tới hiệp đồng tác dụng dẫn tới hạ huyết áp quá mức.
+mất cân bằng điện giải (đặc biệt làm hạ kali máu) khi kết hợp với corticosteroid, acth,
+salbutamol
+, carbenoxolon, amphotericin b hoặc reboxetine.
+có thể làm tăng tác dụng với thuốc giãn cơ.
+các thuốc chống đông và
+thuốc điều trị gout
+có thể bị giảm tác dụng khi sử dụng kết hợp với thuốc lợi tiểu thiazid.
+sử dụng cùng thuốc gây mê, glycosid,
+vitamin d
+làm tăng tác dụng của các thuốc này.
+làm tăng độc tính của của các thuốc như
+allopurinol
+và tetracyclin khi sử dụng đồng thời.
+3.2.7 chế phẩm và liều dùng
+một số chế phẩm thuộc nhóm thuốc lợi tiểu thiazid
+chlorothiazide (diuril,...): uống 0,5 – 1g/ngày chia 2 lần.
+hydrochlorothiazide (esidrix, hydrodiuril,...): uống 0,025 – 1g/ngày chia 2 lần.
+indapamide
+(lozol, indapen,...): uống 2,5 – 10 mg/ngày chia 2 lần
+đối với điều trị tăng huyết áp, trên lâm sàng thường có sự kết hợp giữa thuốc lợi tiểu thiazid với các thuốc huyết áp khác (amlodipin,...) để đáp ứng hiệu quả điều trị.
+hiện nay, trên thị trường có rất nhiều sản phẩm có thể biết đến như: coirbevel 150/12,5 với 2 hoạt chất hydrochlorothiazide và
+irbesartan
+do công ty tnhh hasan dermapharm sản xuất có giá khoảng 185.000đ /28 viên hay
+coversyl plus 10mg/2.5mg
+có xuất xứ từ ireland với giá khoảng 300.000đ /30 viên,...
+3.3 thuốc lợi tiểu quai (furosemid, bumetanid...)
+3.3.1 dược động học
+hấp thu tốt qua đường uống, mức độ hấp thu có sự khác nhau tùy thuộc vào loại thuốc,
+sinh khả dụng
+đường uống tương đối cao, đối với furosemid là 60% và bumetanide khoảng 100%.
+tỷ lệ các phân tử thuốc liên kết với protein huyết tương tương đối lớn (khoảng 90 – 98%).
+tác dụng xuất hiện nhanh, cụ thể: đối với furosemid là từ 3 – 5 phút sau tiêm tĩnh mạch, từ 10 – 20 phút sau khi uống; với bumetanide, tác dụng xuất hiện sau uống 30 phút.
+furosemid có thời gian tác dụng kéo dài từ 4 – 6 giờ và có thể lên đến 8 giờ đối với bumetanid.
+thời gian bán thải (t1/2) của thuốc khoảng từ 1 – 1,5 giờ.
+các thuốc trong nhóm được thải trừ chủ yếu qua thận (65-80%) và một lượng khoảng 18-30% được thải trừ qua mật.
+3.3.2 tác dụng dược lý và cơ chế
+cơ chế tái hấp thu na+, k+, cl- ở nhánh lên quai henle
+các thuốc có tác dụng chủ yếu lên nhánh dày lên của quai (đoạn phình to của quai).
+cơ chế gây lợi tiểu bao gồm:
+thuốc ức chế trực tiếp lên kênh đồng vận chuyển na+/k+/2cl- ở đoạn dày của nhánh lên quai henle, làm tăng thải trừ những ion này kéo theo tăng bài xuất nước từ đó dẫn đến tác dụng lợi tiểu.
+thêm vào đó, thuốc cũng có tác động lên ống lượn xa và ống lượn gần làm giảm tái hấp thu na+, cl- và tăng thải trừ k+.
+ngoài ra, thuốc còn có tác dụng làm giãn mạch máu ở thận, làm giảm sức cản ở mạch thận và làm tăng lưu lượng máu đến thận kết hợp với tăng tốc độ lọc cầu thận và phân phối máu tới các vùng sâu ở vỏ thận, kháng adh (antidiuretic hormon -
+hormon chống bài niệu
+) tại ống lượn xa.
+từ các yếu tố đó dẫn đến tác dụng lợi tiểu của thuốc.
+do có tác dụng lợi tiểu mạnh và thời gian tác dụng ngắn nên thuốc thường dùng trong các trường hợp cấp cứu với cơn phù cấp.
+đồng thời, thuốc có thể dùng điều trị
+tăng canxi máu
+do làm tăng đào thải ca2+ và mg2+ niệu.
+3.3.3 chỉ định
+trong các trường hợp cấp cứu như: cơn tăng huyết áp cấp, phù nặng hay phù phổi cấp
+bệnh nhân mắc suy tim trái cấp và
+suy tim mạn tính
+có phù đã kháng với các thuốc lợi tiểu khác
+điều trị phù do các bệnh lý về gan, thận, phổi và phòng/điều trị sản giật ở phụ nữ có thai
+hiệu quả trong điều trị tăng canxi máu và trong điều trị suy thận có nồng độ ure trong máu cao
+3.3.4 chống chỉ định
+trong các bệnh lý như: gout, xơ gan, tình trạng tiền hôn mê gan hoặc hôn mê gan có kèm xơ gan.
+mẫn cảm với dẫn chất sulfonamid, ví dụ như sulfamid hạ đường huyết (gliclazide,...).
+bệnh nhân có các tình trạng như: mất nước, thể tích máu giảm, hạ kali hoặc natri huyết nặng.
+trường hợp bệnh nhân sử dụng thuốc gây độc đối với thận dẫn đến vô niệu hoặc suy thận
+phụ nữ có thai trong 3 tháng đầu của thai kỳ không được sử dụng bumetanide
+3.3.5 tác dụng không mong muốn
+rối loạn điện giải (giảm cl-, giảm k+, giảm ca2+, giảm h+ máu), mất nước, nhiễm base chuyển hóa gây ra các biểu hiện như chuột rút, mỏi mệt, hạ huyết áp thế đứng và có thể dẫn đến tiền hôn mê gan.
+rối loạn chuyển hóa: tăng acid uric máu, tăng glucose máu, tăng cholesterol máu
+dẫn đến rối loạn hoạt động của các bộ phận khác trong cơ thể như hoạt đông tạo máu (giảm số lượng bạch cầu và tiểu cầu); chức năng gan/thận; hoạt động tiêu hóa (có thể gây xuất huyết).
+gây độc đối với dây thần kinh số viii - dây thần kinh tiền đình ốc tai (có thể gây điếc)
+phản ứng quá mẫn/dị ứng: nổi mẩn, ban đỏ, đau cơ/khớp.
+3.3.6 tương tác thuốc
+kết hợp với kháng sinh nhóm aminosid làm tăng độc tính trên thính giác
+tăng nguy cơ rối loạn nhịp tim khi dùng cùng với các thuốc gây xoắn đỉnh như: quinidin,
+amiodarone
+, disopyramide, astemizol, terfenadin,
+erythromycin
+.
+cơn hạ huyết áp đột ngột xuất hiện nếu dùng phối hợp với các thuốc ức chế men chuyển.
+tác dụng lợi tiểu của thuốc giảm khi có sự xuất hiện của phenytoin.
+làm tăng độc tính của các glycosid trợ tim loại digitalis
+khi sử dụng đường uống, bumetanide bị giảm hâp thu qua
+đường tiêu hóa
+khi dùng kết hơpj với các antacid
+3.3.7 chế phẩm và liều dùng
+một số chế phẩm thuộc nhóm thuốc lợi tiểu quai
+trong nhóm thuốc lợi tiểu quai, furosemid là hoạt chất được sử dụng phổ biến nhất với biệt dược gốc đường uống là là lasix 40 - sản phẩm của hãng sanofi với hàm lượng 40mg.
+trường hợp thuốc này hết hàng, bạn có thể thay thế bằng urostad 40 sản xuất bởi stella hoặc furosemid 40mg của công ty cổ phần hoá - dược phẩm mekophar có giá khoảng 70.000đ/300 viên.
+ngoài ra, furosemid còn được bào chế dưới dạng dung dịch dùng để tiêm bắp/tiêm tĩnh mạch với một số sản phẩm như:  furosemidum polpharma (xuất xứ balan, hàm lượng: 20mg/2ml/ống, giá: 300.000đ/50 ống), vinzix (sản phẩm của dược phẩm vĩnh phúc, hàm lượng: 20mg/2ml/ống, giá: 70.000đ/10 ống),...
+liều dùng:
+furosemid (lasix, urostad 40,...): uống 20mg - 80mg/ngày; tiêm bắp, tiêm tĩnh mạch: 20-40mg/lần/ngày.
+bumetanid (bumex,...): uống 0,5 - 2mg/ngày; tiêm bắp, tiêm tĩnh mạch: 0,5-1g/ngày.
+3.4 nhóm thuốc lợi giữ kali (spironolactone, triamterene,...)
+các thuốc lợi tiểu thuộc nhóm này có tác dụng chủ yếu tại ống lượn xa và ống góp.
+dựa vào cơ chế, có thể chia nhóm này thành 2 loại:
+thuốc lợi tiểu chẹn kênh natri, bao gồm: amiloride và triamterene
+thuốc đối kháng với thụ thể mineralocorticoid (thuốc kháng aldosteron), bao gồm: spironolactone và eplerenone.
+trong đó, tiêu biểu nhất trong nhóm này là spironolacton và dưới đây là các thông tin dược lý của spironolacton.
+3.4.1 dược động học
+dễ hấp thu qua đường uống (khoảng 70-90%).
+khả năng liên kết với protein huyết tương cao, khoảng 90%.
+tác dụng xuất hiện chậm (sau uống 2-4 giờ) nhưng kéo dài (48-72 giờ).
+tỷ lệ lớn thuốc bị chuyển hóa lần đầu qua gan.
+thuốc đi qua được rau thai và sữa mẹ.
+thuốc được thải trừ qua thận và phân với thời gian bán thải khoảng 12-24 giờ.
+3.4.2 tác dụng dược lý và cơ chế
+cơ chế tác dụng của thuốc lợi tiểu kháng aldosteron
+spironolacton có bản chất là một steroid và có cấu trúc giống với aldosteron (hormon được tiết ra từ tuyến thượng thận).
+thuốc được biết đến là chất đối kháng thụ thể mineralocorticoid (kháng aldosteron) và cũng có tác dụng đối kháng thụ thể androgen và
+progesterone
+.
+tác dụng tại thận: spironolacton ức chế cạnh tranh với aldosteron trên ống lượn xa và ống góp, cụ cụ thể: thuốc ngăn aldosteron tiếp xúc với thụ thể của chúng trên các kênh trao đổi na+ và k+, từ đó làm tăng bài tiết
+natri clorid
+và nước và làm giảm bài tiết các
+ion kali
+.
+do đó, các thuốc này thường dùng phối hợp với thuốc lợi tiểu làm giảm kali máu trong điều trị bệnh lý tim mạch.
+3.4.3 chỉ định
+sử dụng liều thấp để điều trị đối với bệnh nhân suy tim có phân suất tống máu thất trái < 35% (ef < 35%) và suy tim nặng nyha iii-iv.
+điều trị phù do tăng quá mức aldosteron hoặc phù vô căn, phù do xơ gan, suy tim sung huyết,
+hội chứng thận hư
+.
+trên lâm sàng, để đạt hiệu quả điều trị người ta thường phối hợp với các thuốc lợi tiểu khác
+điều trị tăng huyết áp nhưng có tác dụng kém trong đơn trị liệu nên thường cần phối hợp thuốc.
+3.4.4 chống chỉ định
+đối với bệnh nhân có tình trạng  tăng kali máu, giảm natri máu, vô niệu,
+suy thận cấp
+hoặc suy thận nặng, bệnh addison hoặc mẫn cảm với thuốc.
+3.4.5 tác dụng không mong muốn
+biểu hiện toàn thân: ngủ gà, mệt mỏi, lú lẫn, nhức đầu, ngủ gà.
+rối loạn nội tiết với các biểu hiện: vú to, liệt dương ở đàn ông, rối loạn kinh nguyệt, mất kinh, chảy máu sau mãn kinh, tăng tiết sữa ở phụ nữ cho con bú.
+tiêu hóa: chán ăn, nôn và buồn nôn, đau bụng, tiêu chảy.
+3.4.6 tương tác thuốc
+tình trạng tăng kali máu vừa đến nặng, đe dọa tính mạng có thể xảy ra khi sử dụng đồng thời với các chất ức chế men chuyển (ace ) hoặc thuốc đối kháng thụ thể angiotensin ii (đặc biệt ở người bị suy thận)
+giảm tác dụng chống đông của coumarin, dẫn chất indandion hoặc
+heparin
+khi sử dụng đồng thời.
+làm giảm tác dụng hạ huyết áp và làm tăng độc tính trên thận khi dùng đồng thời với các thuốc chống viêm không steroid (đặc biệt là
+indomethacin
+).
+làm giảm
+độ thanh thải
+của lithi có thể dẫn đến ngộ độc khi sử dụng đồng thời.
+3.4.7 chế phẩm và liều dùng
+một số chế phẩm thuộc nhóm thuốc lợi tiểu giữ kali
+spironolactone
+(aldactone, verospiron,...): phù do các bệnh tại thận, gan, tim: 25-200 mg/ngày chia 2 lần; tăng huyết áp: 50-100mg/ngày chia 2 lần.
+ngoài ra, triamteren và amilorid cũng là 2 thuốc thuộc nhóm này.
+tuy nhiên chúng không tranh chấp với aldosteron mà chúng làm giảm tính thấm của ống lượn xa với na+ nên tăng thải na+ kéo theo nước nên có tác dụng lợi tiểu.
+thuốc nhóm này thường được kết hợp với các thuốc lợi tiểu thiazid (hydroclorothiazid) để đạt hiệu quả trong điều trị cao huyết áp hoặc phù, một số sản phẩm có mặt trên thị trường bao gồm: dyazide, maxzide,...
+3.5 lợi tiểu thẩm thấu (mannitol, sorbitol,...)
+các thuốc này bao gồm các chất hòa tan có thể lọc tự do qua cầu thận, khi qua ống thận thì được hấp thu có giới hạn.
+và gần như chúng không có tác dụng dược lý.
+thường dùng trong trường hợp sau khi mổ, bệnh nhân đi tiểu ít.
+hoặc người bệnh bị nhiễm độc, cần tăng lợi niệu để đào thải chất độc.
+thuốc được dùng nhiều nhất trong nhóm này là mannitol và dưới đây là thông tin về dược lý của mannitol.
+3.5.1 dược động học
+khoảng 7-10% lượng
+manitol
+vào trong cơ thể bị chuyển hóa.
+chúng chủ yếu được đào thải qua thận dưới dạng không đổi và kéo theo một lượng nước tương ứng vào nước tiểu.
+3.5.2 cơ chế tác dụng
+cơ chế tác dụng của mannitol
+sau khi tiêm vào tĩnh mạch, manitol phân bố vào các khoảng gian bào và đi theo máu đến thận.
+tại đây do mannitol có kích thước phân tử lớn nên ít bị hấp thu qua ống thận, dẫn đến làm tăng áp lực thẩm thấu ở ống thận, kéo nước từ máu di chuyển qua ống thận vào lòng ống rồi được bài tiết ra ngoài nên có tác dụng lợi tiểu.
+3.5.3 chỉ định
+điều trị tăng nhãn áp, phù não do
+tăng áp lực nội sọ
+.
+dùng trong trường hợp nhiễm độc
+duy trì chức năng tạo nước tiểu của thận trong các trường hợp suy thận cấp, hoại tử ống thận hoặc thiểu niệu sau mổ hoặc sau chấn thương
+dự phòng hoại tử thận cấp xuất phát do hạ huyết áp
+3.5.4 chống chỉ định
+không dùng khi cơ thể mất nước.
+trong các tình trạng bệnh lý về tim như suy tim sung huyết, các bệnh tim nặng hay bệnh lý về phổi như phù phổi, sung huyết phổi.
+chảy máu nội sọ sau
+chấn thương sọ não
+(ngoại trừ trong lúc phẫu thuật mở hộp sọ)
+3.5.5 tác dụng không mong muốn
+biểu hiện toàn thân: sốt, nhức đầu, rét run
+rối loạn điện giải, mất cân bằng nước  và mất cân bằng kiềm - toan
+tiêu hóa: nôn, buồn nôn, tiêu chảy.
+3.5.6 tương tác thuốc
+làm giảm tác dụng của lithi khi sử dụng đồng thời nên cần theo dõi đáp ứng trong quá trình điều trị
+3.5.7 chế phẩm và liều dùng
+dung dịch
+mannitol 10-20% truyền nhỏ giọt tĩnh mạch.
+vd: osmitrol, osmofudin 20%,...
+một số chế phẩm thuộc nhóm thuốc lợi tiểu thẩm thấu
+3.5.8 một số lưu ý khi phối hợp thuốc
+thuốc lợi tiểu
+chủ yếu được sử dụng điều trị tình trạng phù từ các nguyên nhân khác nhau.
+tuy nhiên, hiện nay trong điều trị tăng huyết áp và suy tim, phương pháp đơn trị liệu bằng thuốc lợi tiểu thường kém hiệu quả nên trên lâm sàng người ta thường phối hợp với thuốc điều trị tăng huyết áp và điều trị suy tim khác để đạt hiệu quả điều trị.
+===> xem thêm các thuốc điều trị tăng huyết áp:
+thuốc điều trị tăng huyết áp: dược lý và ứng dụng trên lâm sàng
+phối hợp thuốc điều trị tăng huyết áp và suy tim có hạ k+ máu với thuốc lợi tiểu giảm k+ máu có thể gây hạ k+ máu quá mức.
+để khắc phục tình trạng này, có thể phối hợp các thuốc lợi tiểu giảm k+ máu với thuốc lợi tiểu giữ k+ máu.
+không nên phối hợp hai thuốc cùng cơ chế để tránh tăng tác dụng không mong muốn trong khi tác dụng lợi tiểu cũng không tăng thêm.
+phối hợp thuốc lợi tiểu “quai” như furosemid với kháng sinh độc với thính giác (aminoglycosid:
+amikacin
+, gentamycin,...) có thể gây điếc không hồi phục.
+3.6 kết luận
+bảng tóm tắt dược lý nhóm thuốc lợi tiểu
+nhóm thuốc lợi tiểu
+cơ chế
+đích tác dụng
+vị trí tác động
+xu hướng bài tiết k+
+chỉ định chính
+hoạt chất thường dùng
+thuốc ức chế carbonic anhydrase
+tăng bài tiết na+ niệu
+enzyme carbonic anhydrase
+ống lượn gần
+tăng
+tăng nhãn áp
+động kinh
+acetazolamide (diamox,...)
+thuốc lợi tiểu thiazid
+tăng bài tiết na+ niệu
+chất đồng vận na+/cl-
+ông lượn xa
+tăng
+tăng huyết áp
+phù
+suy tim
+tăng canxi niệu
+hydrochlorothiazide (esidrix,...)
+thuốc lợi tiểu quai
+tăng bài tiết na+ niệu
+chất đồng vận na+/k+/2cl-
+quai henle
+tăng
+phù kết hợp với suy tim, thiểu niệu, tăng huyết áp
+furosemid (lasix,...)
+thuốc lợi tiểu giữ kali
+tăng bài tiết na+ niệu
+- kênh na+ biểu mô
+- thụ thể  mineralocorticoid
+ống lượn xa
+ống
+giảm
+triamterene: lợi tiểu bổ sung kali để giảm nguy cơ hạ kali máu; tăng huyết áp
+spironolactone: suy tim, phù, giảm nguy cơ hạ kali máu
+triamterene (dyazide,...)
+spironolactone (aldactone)
+thuốc lợi tiểu thẩm thấu
+thẩm thấu (tăng bài tiết nước)
+không xác định
+ống lượn gần
+nhánh xuống mỏng quai henle
+ống góp
+tăng
+suy thận cấp
+phù não
+tăng nhãn áp
+mannitol (osmitrol,..)
+4
+một số thuốc lợi tiểu có nguồn nguốc từ dược liệu
+ngoài các thuốc lợi tiểu thông dụng trên, trong dân gian ta cũng lưu truyền rất nhiều bài thuốc đông y lợi tiểu.
+trong bài viết này, chúng tôi đề cập đến một số bài thuốc tiêu biểu nhất cho bạn đọc tham khảo.
+4.1 kim tiền thảo - dược liệu có tác dụng lợi tiểu
+kim tiền thảo là một trong những thảo dược quý của nước ta.
+theo đông y, kim tiền thảo có vị ngọt mặn, tính hơi hàn, dẫn vào các tạng thận, bàng quang, gan và mật.
+loài cây này có tác dụng thanh nhiệt, lợi thủy, tiêu độc.
+do đó, nó được ứng dụng trong các bài thuốc lợi tiểu, sỏi thận,
+sỏi mật
+và tiêu ung
+nhọt
+.
+cơ chế của tác dụng này, là kim tiền thảo làm lợi tiểu, tăng lượng nước tiểu do đó làm bào mòn sỏi và hạn chế sự gia tăng kích thước của sỏi.
+kim tiền thảo - thảo dược có tác dụng lợi tiểu
+trong dân gian lưu truyền cách sử dụng cây kim tiền thảo với tác dụng lợi tiểu trị sỏi thận như sau:
+chuẩn bị lá cây kim tiền thảo rửa sạch.
+đun sôi với nước khoảng 30 đến 60 phút rồi lấy thuốc uống.
+lưu ý, mỗi ngày dùng không được nhiều hơn 40 gam lá.
+đồng thời, khi dùng bạn chú ý không dùng vào buổi tối để tránh tiểu đêm nhiều gây mất ngủ.
+===> xem thêm thông tin về dược liệu kim tiền thảo:
+cây kim tiền thảo - vị thuốc trị sỏi thận, sỏi tiết niệu hiệu quả
+4.2 bông mã đề giúp lợi tiểu
+mã đề
+hay còn gọi là xa tiền, là cây cỏ sống lâu năm, có trên khắp đất nước ta.
+cây mã đề có tính hàn, vị ngọt, dẫn vào các tạng gan, thận với tác dụng lợi tiểu, thanh can - phế… do đó, trong dân gian, cây mã đề được vận dụng trong rất nhiều bài thuốc.
+bài thuốc bông mã đề giúp lợi tiểu
+trong đó, bài thuốc thông tiểu được tiến hành như sau:
+chuẩn bị: hạt mã đề,
+cam thảo
+phơi hoặc sấy khô.
+cách làm: dùng 10gam hạt mã đề và 2 gam cam thảo sắc với 600ml nước.
+đun sôi rồi giữ nhỏ lửa khoảng 30 phút.
+cách sử dụng: gạn nước sắc thu được, chia làm 3 lần uống trong ngày.
+lưu ý, những người hay đi tiểu quá nhiều, đại tiện táo bón, thận hư thì không nên dùng.
+4.3 uống nước râu ngô - lợi tiểu cho cả phụ nữ mang thai
+râu ngô
+cũng là một trong những vị thuốc được sử dụng rộng rãi trong dân gian ra.
+bởi có tác dụng lợi tiểu, làm tăng sự bài tiết của mật nên râu ngô được dùng làm thuốc thông tiểu tiện.
+uống nước râu ngô giúp lợi tiểu
+để sử dụng râu ngô, ta có các cách sau:
+dùng 10 gam râu ngô khô, cắt thành các khúc ngắn.
+đun sôi với 200ml nước, gạn lấy nước để uống.
+cứ cách khoảng 3 đến 4 giờ lại uống từ 1 đến 3 thìa súp.
+chế râu ngô thành cao lỏng, đóng lọ nhỏ giọt 20 gam.
+sử dụng hàng ngày, mỗi ngày uống từ 2 đến 3 lần, mỗi lần uống khoảng 30 đến 40 giọt trước bữa ăn.
+5
+các thắc mắc thường gặp của người bệnh khi sử dụng thuốc lợi tiểu
+5.1 thuốc lợi tiểu giảm cân - có phải không?
+như phần trên đã trình bày, thuốc lợi tiểu làm cho thận bài tiết ra nhiều muối và nước qua đường nước tiểu.
+bởi, cơ thể của chúng ta có đến 70% là nước, do đó nhiều người tận dụng cơ chế mất nước để giảm cân.
+tất nhiên, khi cơ thể chúng ta đa phần là nước, thì mất nước sẽ làm giảm cân.
+tuy nhiên, đây là hiện tượng giảm cân giả và đem đến nhiều tác hại nguy hiểm.
+các thuốc lợi tiểu chỉ sử dụng cho những người bệnh bí tiểu tiện, và những bệnh nhân có chứng phù, cao huyết áp.
+các thuốc này khi sử dụng lâu, hoặc sử dụng không đúng cách sẽ gây mất cân bằng chuyển hóa và nước - điện giải trong cơ thể.
+đặc biệt, với người bình thường, nếu sử dụng thuốc lợi tiểu để giảm cân có thể làm khô môi, thiếu nước, tim đập nhanh, khó thở…
+như vậy, với liệu pháp sử dụng thuốc lợi tiểu để giảm cân được coi là “lợi bất - cập hại”.
+5.2 uống thuốc lợi tiểu nhiều có hại gì không?
+đây cũng là một trong những câu hỏi được nhiều bạn đọc quan tâm.
+đầu tiên, chúng tôi xin lưu ý rằng khi sử dụng bất kể thuốc gì, nếu sử dụng quá liều hay sử dụng không đúng cách đều có thể gây hại cho cơ thể bạn.
+các thuốc lợi tiểu là thuốc được ứng dụng để điều trị các bệnh lý về tim mạch, huyết áp.
+bạn phải sử dụng các thuốc này theo đúng chỉ định của bác sĩ.
+bởi, nếu sử dụng không đúng mục đích hay chỉ dẫn sẽ gây hại cho cơ thể của chính bản thân mình.
+khi sử dụng thuốc lợi tiểu ở số ít người bệnh có thể gây ra một số tác hại như sau:
+mất cân bằng nước và điện giải, gây tê chân tay, co cơ thậm chí có thẻ gây ra tình trạng hôn mê, co giật, nguy cơ tử vong cao.
+bởi tác dụng lợi tiểu, nên khi sử dụng buổi tối người bệnh có thể gây ra chứng tiểu đêm, gây mất ngủ cho người bệnh.
+đồng
+thời, các thuốc này còn có thể gây ra các nguy cơ tăng mỡ máu, tiểu đường và mắc bệnh gút.
+5.3 ăn gì lợi tiểu cho bà bầu?
+ở một số phụ nữ mang thai, có thể gặp tình trạng bí tiểu tiện.
+tình trạng này khiến cho người mẹ cảm thấy khó chịu, bứt rứt không yên, ăn uống không ngon miệng.
+hiện tượng này là do, khi đứa trẻ đang lớn dần lên trong bụng sẽ chèn ép bàng quang của người mẹ.
+từ đó, sẽ làm đường tiểu bị cản trở, khiến người mẹ bị bí tiểu tiện.
+nếu tình trạng này diễn ra lâu ngày có thể làm viêm đường tiết niệu, viêm - sỏi bàng quang.
+nhiều mẹ bầu khi gặp phải tình trạng này gây ra tâm lý sợ uống nước, sợ đi tiểu.
+không những thể, hậu quả của tình trạng này làm người mẹ yếu cả về thể chất và tinh thần, từ đó ảnh hưởng đến sự phát triển của thai nhi.
+do đó, khi gặp tình trạng này, người mẹ phải tích cực bổ sung đủ nước trong ngày, không được tự ý uống ít nước.
+đồng thời mẹ bầu cần lưu ý:
+hạn chế tối đa, tốt nhất là không sử dụng các chất kích thích như cà phê, trà, rượu, bia…
+tập cho mình thói quen đi tiểu theo các khung giờ, để tăng phản xạ đi tiểu tự nhiên.
+luôn giữ tinh thần thoải mái, ăn uống điều độ, đủ no, đủ chất dinh dưỡng.
+đồng thời, người mẹ có thể chườm ấm bụng dưới, lăn đều khắp bụng để dễ đi tiểu hơn.
+không được dùng nước quá nóng, có thể kích ứng làm bỏng da.
+phụ nữ khi mang thai hay gặp tình trạng bí tiểu
+ngoài ra, trong dân gian, còn lưu truyền các món ăn giúp mẹ bầu lợi tiểu như sau:
+chuẩn bị: 10 gam bột đậu tương, 10 gam đỗ trọng, cật lợn khoảng 50 gam.
+cùng các gia vị khác như:  gừng, giấm, rượu, muối…
+cách làm:
+- chế biến cật lợn, bỏ lớp trắng bên trong, ngâm với nước muối khoảng 15 phút và rửa sạch.
+- nấu đặc
+đỗ trọng
+rồi thêm rượu, bột đậu tương, dầu ăn cùng với tỏi băm nhuyễn vào.
+- thái cật lợn thành các miếng mỏng, xào cùng với
+gừng
+.
+cho vào nồi nấu đỗ trọng, thêm chút nước nêm sao cho vừa khẩu vị.
+sử dụng: ăn trực tiếp mỗi ngày 1 lần, ăn liên tục như vậy trong vòng 10 ngày.
+kết hợp với phương pháp trên, người bệnh có thể kết hợp với nước uống râu ngô.
+hoặc sử dụng đậu đỏ 30 gam và táo tàu 15 quả để sắc nước uống.
+ở bài viết này chúng tôi đã cung cấp cho bạn đọc các kiến thức về thuốc lợi tiểu.
+cùng với đó là một số bài thuốc dân gian lợi tiểu được lưu truyền từ xa xưa.
+hi vọng qua bài viết này, sẽ giúp ích cho bạn trong quá trình lựa chọn sử dụng các thuốc.
+6
+tài liệu tham khảo
+dược thư quốc gia việt nam
+(xuất bản lần thứ 3, ban hành ngày 23 tháng 12 năm 2022), chuyên luận acetazolamide (109-111),
+furosemide
+(702-704), hydrochlorothiazide (trang 777-779 ), mannitol (931-933), spironolactone (1301-1303), nxb khoa học và kỹ thuật.
+chủ biên pgs.ts nguyễn văn hùng và pgs.ts. nguyễn thị thu phương (2020), thuốc tác dụng trên hệ tim mạch (trang 261-268), giáo trình dược lý học trường đại học y dược hải phòng.
+miriam c. a. kehrenberg and hagen s. bachmann (ngày đăng: 16 tháng 03 năm 2022),
+diuretics: a contemporary pharmacological classification
+, ncbi.
+truy cập ngày: 22 tháng 8 năm 2023
+david h. ellison (ngày đăng: 01 tháng 04 năm 2019),
+clinical pharmacology in diuretic use
+, ncbi.
+truy cập ngày 22 tháng 08 năm 2023
+pegah akbari; arshia khorasani-zadeh (ngày cập nhật: 23 tháng 1 năm 2023),
+thiazide diuretics
+, ncbi.
+truy cập ngày 22 tháng 8 năm 2023.
+xem thêm chi tiết
+có tổng:
+35
+sản phẩm được tìm thấy
+sắp xếp theo
+giá cao đến thấp
+giá thấp đến cao
+bán chạy
+bfs-furosemide 40mg/4ml
+liên hệ
+dạng bào chế:
+dung dịch tiêm
+đóng gói:
+hộp 10 ống x 4ml
+hoạt chất:
+furosemide
+tư vấn ngay
+fudrovide 40
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 2 vỉ x 20 viên
+hoạt chất:
+furosemide, lactose (lactose monohydrate, lactosum)
+tư vấn ngay
+furlac 20mg/2ml
+liên hệ
+dạng bào chế:
+dung dịch tiêm
+đóng gói:
+hộp 5 ống x2ml
+hoạt chất:
+furosemide
+tư vấn ngay
+fudrovide 20mg/2ml
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 2 vỉ x 20 viên
+hoạt chất:
+furosemide, natri clorid, natri hydroxyd
+tư vấn ngay
+spifuca plus
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+furosemide, spironolactone
+tư vấn ngay
+spifuca 50mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+spironolactone
+tư vấn ngay
+spinolac 50mg
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 2 vỉ x 10 viên
+hoạt chất:
+spironolactone
+tư vấn ngay
+entacron 25
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+spironolactone
+tư vấn ngay
+ub – sol
+160.000₫
+dạng bào chế:
+viên nang
+đóng gói:
+lọ 60 viên
+thêm vào giỏ
+mua ngay
+stonil plus
+195.000₫
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 3 vỉ x 10 viên
+thêm vào giỏ
+mua ngay
+kim tiền thảo isopharco
+liên hệ
+dạng bào chế:
+viên nang cứng
+đóng gói:
+6 vỉ x 10 viên
+thêm vào giỏ
+mua ngay
+spinolac fort 50mg/40mg
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 05 vỉ x 10 viên
+hoạt chất:
+furosemide, spironolactone
+tư vấn ngay
+spironolacton 25mg khapharco
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp có 250 viên
+hoạt chất:
+spironolactone
+tư vấn ngay
+miclacol blue - f
+liên hệ
+dạng bào chế:
+viên nén bao đường
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+xanh methylen
+thêm vào giỏ
+mua ngay
+urostad 40
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 5 vỉ x 10 viên
+hoạt chất:
+furosemide
+tư vấn ngay
+furosemidum polpharma 10mg/ml
+liên hệ
+dạng bào chế:
+dung dịch tiêm
+đóng gói:
+hộp 50 ống x 2ml
+hoạt chất:
+furosemide
+tư vấn ngay
+furosan 40mg
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+furosemide
+tư vấn ngay
+franilax (hộp 30 viên)
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+furosemide, spironolactone
+tư vấn ngay
+diamox 250mg
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 100 viên
+hoạt chất:
+acetazolamide
+tư vấn ngay
+acetazolamid pharmedic
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+acetazolamide
+tư vấn ngay
+hỏi đáp về chuyên mục (1 câu hỏi)
+11
+thích
+tôi có đơn thuốc bệnh suy tim cần mua thuốc.
+nhờ nhà thuốc gọi lại tư vấn giùm tôi
+bởi:
+thu thảo
+vào
+14/12/2020 3:55:43 ch
+thích
+(
+11
+)
+trả lời
+khách hàng đánh giá
+(quy định duyệt bình luận)
+5
+/
+5
+1
+(
+1
+nhận xét)
+5
+100%
+4
+0%
+3
+0%
+2
+0%
+1
+0%
+chia sẻ nhận xét
+đánh giá và nhận xét
+ta
+thiên an
+14-12-2020
+điểm đánh giá:
+5
+/
+5
+thuốc ở trung tâm thuốc dùng tốt, mình từng dùng thấy hiệu quả, ok lắm, cảm ơn dược sĩ nhà thuốc đã tư vấn tận tình
+trả lời
+cảm ơn (
+12
+)

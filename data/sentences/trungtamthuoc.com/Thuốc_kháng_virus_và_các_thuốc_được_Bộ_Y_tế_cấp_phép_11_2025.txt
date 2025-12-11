@@ -1,0 +1,1066 @@
+thuốc kháng virus và các thuốc được bộ y tế cấp phép 11/2025
+
+cập nhật lần cuối:
+thứ hai, 24/11/2025 17:44 ch
+, 12 phút đọc
+nếu phát hiện nội dung không chính xác, vui lòng phản hồi thông tin cho chúng tôi
+tại đây
+thế giới đã ghi nhận nhiều đại dịch khủng khiếp do virus gây ra như đại dịch cúm 1889 - 1890, đại dịch ebola (2014), đại dịch hiv - aids và gần đây nhất là đại dịch viêm phổi cấp do virus corona chủng mới gây ra (covid-19).
+vì vậy, thuốc kháng virus được tìm ra có ý nghĩa vô cùng quan trọng đối với nhân loại.
+vậy thuốc kháng virus là gì?
+cơ chế tác dụng của thuốc kháng virus như thế nào?
+hãy cùng trung tâm thuốc tìm hiểu qua bài viết dưới đây.
+1
+virus là gì?
+1.1 virus là gì?
+virus
+là những sinh vật có kích thước nhỏ bé, không thể tự nhân lên.
+chúng sống kí sinh trong vật chủ, sử dụng vật chất và năng lượng trong tế bào sống của vật chủ để nhân đôi và lây truyền qua các tế bào khác.
+virus không có cấu tạo tế bào, do đó mỗi virus được gọi là
+hạt viru
+s hay còn được gọi là
+hạt virion
+.
+cấu trúc chung của virus bao gồm:
+lõi acid nucleic.
+vỏ protein.
+ngoài ra một số virus còn có lớp vỏ bao ngoài riêng.
+hình ảnh cấu tạo một virus
+1.2 vật chất di truyền của virus
+dựa vào thành phần vật chất di truyền bên trong lõi acid nucleic, ta có thể phân loại các loại virus như sau:
+virus có vật chất di truyền là adn
+herpesvirus gây bệnh thủy đậu, bệnh zona, bệnh herpes.
+adenovirus gây bệnh viêm kết mạc ở mắt, viêm họng.
+hepadnavirus gây bệnh viêm gan b.
+papillomavirus gây bệnh hột cơm.
+virus có vật chất di truyền là
+arn
+rubella virus gây bệnh sởi.
+rhabdovirus gây bệnh dại.
+picornavirus gây bệnh bại liệt, viêm màng não, cảm lạnh.
+arenavirus gây ra bệnh viêm màng não, sốt lassa.
+arbovirus gây bệnh sốt vàng.
+orthromyco virus gây cúm.
+bệnh sởi,
+quai bị
+gây ra bởi virus paramyxovirus.
+1.3 con đường lây truyền của virus
+virus lây truyền từ người qua người, từ động vật qua người qua nhiều con đường khác nhau như:
+hít phải không khí có nhiễm virus.
+một số loại virus lây qua đường máu.
+từ mẹ truyền sang con khi mang thai hoặc cho con bú.
+lây truyền qua đường tình dục không an toàn.
+virus có thể xâm nhập và tấn công vào các cơ quan trong hệ tuần hoàn, hệ hô hấp, hệ thần kinh và gây các bệnh lý nguy hiểm đến sức khỏe như bệnh cúm, bệnh dại,
+viêm gan virus a
+, b, c, bệnh
+sars
+, hpv,...
+hình ảnh minh họa một số con đường lây truyền của virus
+1.4 sự nhân lên của virus trong tế bào vật chủ
+để biết được cơ chế của các loại kháng virus, cùng tìm hiểu chu trình nhân lên của virus trong tế bào vật chủ qua sơ đồ tóm tắt qua những giai đoạn sau:
+bám dính và xâm nhập → tháo vỏ  → tổng hợp protein giai đoạn sớm →  tổng hợp acid nucleic → tổng hợp protein giai đoạn muộn → giải phóng.
+chu trình nhân lên của virus trong tế bào vật chủ
+một nhóm virus có vật liệu di truyền là arn có tên gọi khác là
+retrovirus
+chứa enzym sao mã ngược (tên tiếng anh là reverse transcriptase - rt) sẽ giúp tạo arn từ adn, đo đó việc tìm ra
+thuốc điều trị retrovirus
+vẫn được xem là dấu hỏi cho các nhà khoa học.
+quá trình hiv nhân lên trong cơ thể con người
+thông thường, khoảng thời gian virus nhân lên đỉnh điểm chính là thời điểm ngay trước khi xuất hiện các dấu hiệu lâm sàng đầu tiên.
+do đó việc sử dụng các thuốc kháng virus nên bắt đầu càng sớm càng tốt để đảm bảo hiệu quả điều trị.
+2
+thuốc kháng virus là gì?
+thuốc kháng virus
+hay còn gọi là
+thuốc điều trị virus
+, tên tiếng anh là
+antiviral drugs
+.
+đây là những thuốc tác động vào một hoặc nhiều khâu trong chu trình nhân lên của virus trong chu trình trên, do đó kiểm soát sự nhân lên của virut trong tế bào vật chủ.
+3
+phân loại các nhóm thuốc kháng virus
+3.1 phân loai thuốc kháng virus theo cơ chế tác dụng
+nhóm thuốc ức chế thoát vỏ
+( thuốc amantadine, rimantadine,...)
+màng tế bào của virus có thành phần rất quan trọng là protein m2.
+protein m2 giúp màng tế bào virus hòa vào màng tế bào vật chủ, giải phóng vật liệu di truyền adn hoặc arn vào vật chủ.
+các thuốc ức chế thoát vỏ giúp quá trình xâm nhập của virus vào tế bào bị ngăn cản.
+nhóm thuốc ức chế adn polymerase và arn polymerase
+( thuốc
+ribavirin
+)
+nhóm thuốc có tác dụng ức chế sự sao chép của virus, làm quá trình nhân lên bị kết thúc sớm thông qua ngăn cản quá trình sao mã, dịch mã.
+nhóm thuốc ức chế giải phóng virus ra khỏi tế bào vật chủ
+(thuốc
+zanamivir
+)
+enzyme neuraminidase giúp virus được phóng thích ra ngoài tế bào để xâm nhập đến các tế bào lành khác.
+nhóm thuốc ức chế giải phóng virus ra khỏi tế bào vật chủ ức chế sự hoạt động của enzyme neuraminidase, khiến quá trình phóng thích bị ngăn cản.
+nhóm thuốc điều hòa miễn dịch
+( thuốc interferon, y - globulin )
+interferon
+có công dụng ngăn cản quá trình  dịch mã của virus, do đó virus không thể nhân lên trong tế bào vật chủ.
+kháng thể y - globulin làm bất hoạt tác nhân gây bệnh như virus sởi, virus viêm gan, virus dại,...
+3.2 phân loại thuốc kháng virus theo tác nhân gây bệnh
+thuốc kháng virus herpes.
+thuốc kháng virus hô hấp.
+thuốc kháng hiv.
+thuốc kháng virus viêm gan.
+4
+thuốc kháng virus herpes
+4.1 nguyên nhân gây bệnh herpes
+herpes là loại virus thường gặp nhất, gây ra các bệnh thường gặp là:
+virus herpes simplex
+, viết tắt  là hsv có hai type bao gồm: hsv-2 và hsv-1 gây các bệnh là:
+hsv tuýp 1
+gây các bệnh ở mắt, miệng, mặt da, thực quản, não.
+herpes miệng do hsv type 1 gây nên
+hsv tuýp 2
+gây bệnh ở cơ quan sinh dục, như
+mụn rộp sinh dục
+trực tràng, da, tay hoặc màng não.
+mụn rộp sinh dục do hsv type 2
+virus thủy đậu - zoster (type 3): varicella zoster virus (vzv)
+là loại virus
+bệnh thủy đậu ở trẻ em
+và bệnh zona ở người lớn.
+bệnh zona
+thần kinh ở người lớn xảy ra khi virus gây
+bệnh thủy đậu
+được hoạt động trở lại.
+người bị zona do vzv gây nên
+epstein barr virus (ebv)
+gây bệnh tăng bạch cầu đơn nhân.
+cytomegalovirus (cmv)
+gây bệnh viêm võng mạc ở bệnh nhân aids.
+ngoài ra còn các loại virus herpes khác là
+human herpes 6 (hh6), human herpes 7 (hh7), human herpes 8 (hh8).
+4.2 các loại thuốc kháng virus herpes
+các loại thuốc dùng để điều trị herpes toàn thân bao gồm:
+acyclovir.
+valaciclovir.
+famciclovir.
+isopresinosine.
+các loại thuốc uống điều trị herpes
+có thể dùng các thuốc tại chỗ các thuốc:
+acyclovir 5%.
+kem penciclovir 1%.
+docosanol.
+các thuốc bôi thông dụng sử dụng điều trị herpes
+tùy thuộc vào cơ địa bệnh nhân, giai đoạn mệnh mà liều dùng thuốc và số ngày dùng thuốc sẽ được cân nhắc tùy từng đối tượng.
+4.3 tác dụng của thuốc điều trị herpes
+hsv là bệnh có thể tự khỏi mà không cần can thiệp.
+tuy nhiên những đợt khởi phát của bệnh herpes khiến bệnh lan ra các vùng da khác rất mạnh mẽ, gây khó chịu, tổn thương da, viêm nhiễm và để lại sẹo sau khi khỏi bệnh.
+do đó người dùng nên được chỉ định dùng thuốc kháng virus herpes vào thời điểm khởi phát để ngăn ngừa lây lan và bội nhiễm và biến chứng có thể xảy ra.
+4.4 lưu ý khi dùng thuốc kháng virus herpes
+bệnh nhân nên được sử dụng thuốc kháng virus càng sớm càng tốt ngay sau khi phát hiện bệnh.
+với các thuốc bôi ngoài da, bệnh nhân không được bôi vào mắt, niêm mạc,... và rửa tay sạch sau khi bôi.
+4.5 một số thuốc kháng virus herpes
+4.5.1 thuốc uống kháng virus thủy đậu - zona acyclovir stada 400mg
+thành phần - công dụng
+phổ tác dụng: acyclovir có công dụng có công dụng với các loại virus herpes như hsv1, hsv2, vzv và ebv.
+acyclovir là sản phẩm chưa có tác dụng kháng virus.
+khi vào cơ thể, qua các giai đoạn chuyển hóa, acyclovir chuyển hóa thành sản phẩm có hoạt tính là acyclovir triphosphat.
+acyclovir phosphat có tác dụng ức chế adn polymerase, đồng thời hoạt chất này còn gắn mạnh với adn của virus, giúp kết thúc chuỗi adn, do đó có tác dụng ức chế quá trình nhân lên của virus trong tế bào vật chủ.
+thuốc acyclovir stada 400mg trị thủy đậu zona
+chỉ định
+acyclovir có công dụng dự phòng và điều trị các bệnh do nhiễm hsv typ 1 và 2 trên các cơ quan như da, niêm mạc, thần kinh và sinh dục.
+thuốc được dùng để điều trị bệnh gây ra bởi virus vzv như bệnh thủy đậu, zona mắt, zona phổi, zona thần kinh.
+thuốc được chỉ định trong trường hợp dự phòng và điều trị nhiễm virus ở những đối tượng bị suy giảm miễn dịch, người cấy ghép cơ quan, bệnh nhân bị bệnh thuỷ đậu.
+tác dụng phụ
+người dùng có thể gặp một số tác dụng không mong muốn khi sử dụng acyclovir, cụ thể là:
+trên cơ quan tiêu hóa: bệnh nhân có thể xuất hiện một số triệu chứng như đau bụng, nôn, buồn nôn.
+một số trường hợp còn bị nhức đầu, ban da.
+liều dùng thuốc acyclovir stada 400mg
+người lớn
+điều trị herpes simplex, herpes sinh dục:
+liều thông thường: 200mg/lần, ngày uống 5 lần, điều trị trong vòng 5-10 ngày.
+với bệnh nhân suy giảm miễn dịch, bị kém hấp thu: 1 viên acyclovir stada 400mg/ lần, ngày uống 5 lần, điều trị trong 5 ngày.
+ngăn tái phát herpes simplex
+liều thông thường: 1 viên/lần, ngày uống 2 viên.
+ở người suy giảm miễn dịch: 200 - 400mg/lần x 4 lần một ngày.
+điều trị thủy đậu: 2 viên acyclovir stada 400mg/ lần, ngày uống 4 - 5 lần, điều trị từ 5 - 7 ngày.
+trẻ em
+điều trị và phòng nhiễm herpes simplex:
+trẻ em trên 2 tuổi: dùng như liều người lớn/
+trẻ em dưới 2 tuổi: dùng với ½ liều của người lớn.
+điều trị thủy đậu
+trẻ em 2 - 5 tuổi: 1 viên/ngày x 4 lần/ ngày, dùng trong vòng 5 ngày.
+trẻ em dưới 2 tuổi: 200mg x 4 lần/ngày.
+phụ nữ có thai và cho con bú
+có được dùng acyclovir stada 400mg không?
+các đối tượng này nên được cân nhắc giữa lợi ích và nguy cơ khi dùng các thuốc có hoạt chất acyclovir để đảm bảo sức khỏe cho bà mẹ và thai nhi.
+dùng acyclovir stada 400mg có hại không?
+một số tác dụng không mong muốn khi sử dụng acyclovir đó chính là người bệnh có thể cảm thấy nôn, choáng váng, đau đầu,... bên cạnh đó dùng thuốc có thể gây suy thận khiến người bệnh lo lắng về các độc tính trên thận và toàn thân, do đó không dùng thuốc để điều trị sớm hoặc các dấu hiệu giảm thì ngừng thuốc khi chưa đủ liều khuyến cáo.
+tuy nhiên acyclovir hiện nay là thuốc được chỉ định trong điều trị và dự phòng nguyên nhân do virus herpes, do đó bệnh nhân nên sử dụng thuốc sớm, dùng thuốc đủ liều khi mới phát hiện bệnh để đảm bảo hiệu quả điều trị cũng như tránh nguy cơ tái phát.
+lưu ý khi sử dụng thuốc acyclovir stada 400mg
+dùng thuốc bằng đường uống có thể phải sử dụng nhiều lần trong ngày do thời gian bán thải của thuốc ngắn, bên cạnh đó việc sử dụng thuốc còn gây một số tác dụng không mong muốn như nôn, buồn nôn,... khiến người dùng không tuân thủ liều điều trị và bỏ thuốc sớm khi bệnh mới bắt đầu giảm, khiến bệnh dễ lây nhiễm trong cộng đồng.
+đặc biệt là những bạn gái khi viêm nhiễm cơ quan sinh dục nữ nguyên nhân do virus herpes sẽ rất dễ bị tái nhiễm, đó cần sử dụng thuốc theo liều khuyến cáo, tránh quên liều để đảm bảo hiệu quả điều trị.
+bệnh nhân nên đi khám định kỳ để phát hiện bệnh sớm khi có dấu hiệu bất thường và tuân thủ liều dùng của thuốc để đảm bảo hiệu quả điều trị dứt điểm, tránh tái phát.
+người dùng có thể dùng thuốc dạng tiêm truyền tĩnh mạch hoặc đường uống để phù hợp với kinh tế và tính chất công việc.
+acyclovir
+stada 400mg giá bao nhiêu?
+thuốc được đóng gói gồm 7 vỉ, mỗi vỉ gồm 5 viên, được bán trên thị trường với giá khoảng 120.000 đồng/ hộp.
+4.5.2 các thuốc bôi trị herpes
+các loại thuốc bôi trị herpes thường được sử dụng có chứa hoạt chất chính là acyclovir, bạn đọc có thể tham khảo thêm các loại thuốc như:
+kem bôi da acyclovir 5 % dùng bôi ngoài da để điều trị nhiễm herpes simplex trên da: herpes môi và sinh dục khởi phát và thứ phát.
+thuốc acyclovir bôi ngoài da stada cream được dùng để bôi ngoài da điều trị herpes ở da như herpes môi, herpes sinh dục.
+5
+các loại thuốc điều trị viêm gan b thế hệ mới nhất hiện nay
+5.1 nguyên nhân gây bệnh viêm gan b
+viêm gan b
+gây ra bởi
+hepatitis b virus
+, viết tắt là
+hbv.
+việt nam là quốc gia có tỷ lệ viêm gan b rất cao, khoảng 10 - 20% dân số mắc
+virus viêm gan b
+(1)*.
+bệnh có hai thể là cấp tính và mạn tính, trong đó:
+viêm gan b cấp tính diễn biến từ từ, kéo dài âm thầm làm tổn thương gan qua nhiều chục năm sau đó mới khởi phát thành viêm gan,
+xơ gan
+, thậm chí là ung thư gan.
+bệnh nhân viêm gan b mạn tính khi nhiễm virus viêm gan b từ 6 tháng trở lên.
+các con đường lây nhiễm virus hbv
+từ mẹ sang con trong quá trình mang thai.
+đường máu.
+đường tình dục không an toàn.
+virus viêm gan b ( hepatitis b virus )
+5.2 các thuốc điều trị viêm gan b mãn tính
+nhóm thuốc điều trị viêm gan b mãn tính mới nhất hiện nay cho người lớn bao gồm:
+nhóm thuốc
+peginterferon
+interferon alfa.
+các thuốc kháng virus viêm gan b cho người lớn
+bao gồm 5 thuốc:
+entecavir.
+tenofovir
+disoproxil fumarate hoặc tenofovir alafenamide.
+telbivudine.
+adefovir
+dipivoxil.
+lamivudine.
+các thuốc dùng để điều trị viêm gan b mãn tính cho người lớn thông dụng hiện nay
+thuốc kháng virus cho trẻ em bị viêm gan b
+gồm 3 thuốc
+telbivudine.
+tenofovir disoproxil fumarate.
+trong trường hợp bệnh nhân bị viêm gan mãn tính, các thuốc có thể được chỉ định đó là nhóm thuốc kháng virus và nhóm thuốc peginterferon alfa 2, trong đó:
+nếu chức năng gan của bệnh nhân đáp ứng đủ, tiêm thuốc peginterferon alfa 2 sẽ được xem là chỉ định đầu tay của bác sĩ.
+các thuốc kháng virus sẽ được chỉ định trong trường hợp bệnh nhân không thích hợp dùng thuốc peginterferon alfa 2 hoặc chức năng gan bất thường.
+thuốc peginterferon alfa
+5.3 cơ chế tác dụng của các thuốc kháng virus viêm gan b
+thuốc kháng virus
+viêm gan b giúp ức chế quá trình nhân lên của hbv trong tế bào gan, do đó ngăn cản các tổn thương gan do virus.
+5.4 tác dụng phụ khi dùng thuốc kháng virus viêm gan b
+tác dụng toàn thân: đau đầu, mệt mỏi,
+chóng mặt
+, buồn nôn.
+tiêu hóa: khó tiêu.
+thần kinh: mất ngủ, lơ mơ.
+thận: gây độc thận, suy giảm chức năng thận,...
+nhiễm
+acid lactic
+.
+viêm gan trầm trọng hơn khi điều trị ngắt quãng.
+5.5 thuốc kháng virus viêm gan b có được bảo hiểm chi trả không ?
+thuốc kháng virus viêm gan b vẫn được bảo hiểm chi trả nếu người bệnh khám đúng tuyến, bảo hiểm y tế sẽ chi trả trong phạm vi và mức hưởng ghi trên thẻ bhyt.
+người bệnh bị viêm gan b mãn tính nên dùng thuốc kiên trì liên tục ít nhất 48 tuần để đảm bảo hiệu quả dùng thuốc.
+việc sử dụng thuốc ngắt quãng không tuân thủ liều dùng khiến tình trạng bệnh tiến triển nặng nề hơn, có thể dẫn đến suy gan, ung thư gan.
+trong trường hợp người dùng sử dụng thuốc gián đoạn với bất kỳ lý do gì, nên thực hiện điều trị vào thời điểm sớm nhất để đảm bảo sức khỏe.
+5.6 lưu ý khi dùng thuốc kháng virus viêm gan b
+thuốc kháng virus viêm gan b có công dụng kiểm soát sự nhân lên của virut trong tế bào gan mà không có công dụng loại bỏ hoàn toàn virus ra ngoài cơ thể, do đó phần lớn bệnh nhân viêm gan b mãn tính phải điều trị bằng thuốc lâu dài, thậm chí cả đời.
+việc phát hiện sớm viêm gan b có nghĩa nghĩa quan trọng giúp bệnh nhân được điều trị kịp thời.
+tại việt nam, mặc dù tỷ lệ mắc viêm gan b rất cao, tuy nhiên người bệnh thường chủ quan, lơ là do bệnh diễn biến rất âm thầm, thậm chí không có bất cứ dấu hiệu bất thường nào.
+đến khi bệnh khởi phát dẫn đến suy gan, xơ gan,
+ung thư gan
+,... mới đến bệnh viện kiểm tra.
+do đó, bệnh nhân cũng nên đến cơ sở y tế để khám định kỳ cũng như kiểm tra chức năng gan để có hướng điều trị thích hợp, ngăn ngừa các biến chứng xấu có thể xảy ra.
+bên cạnh dùng thuốc để điều trị viêm gan b, người bệnh cũng nên duy trì chế độ ăn uống khoa học, nghỉ ngơi, tập luyện, không dùng rượu bia và các chất kích thích.
+đồng thời chủ động thực hiện các biện pháp phòng bệnh tránh lây truyền viêm gan b cho người xung quanh như quan hệ tình dục an toàn, tiêm phòng viêm gan b cho những người trong gia đình.
+5.7 một số loại thuốc điều trị viêm gan b
+5.7.1 thuốc kháng virus viêm gan b cho người lớn tenofovir savi 300mg
+thành phần - công dụng
+thuốc tenofovir savi 300mg có thành phần hoạt chất chính là tenofovir disoproxil fumarate có hàm lượng tương ứng là 300mg/ viên.
+sau khi vào cơ thể, tenofovir disoproxil fumarate chuyển thành dạng có hoạt tính là tenofovir diphosphat.
+hoạt chất này có công dụng ngăn cản sự nhân lên của virus thông qua cơ chế ức chế enzym adn polymerase.
+bên cạnh đó tenofovir còn là hoạt chất ức chế enzym sao chép ngược (rt) của virus hiv typ 1.
+thuốc tenofovir savi 300mg
+chỉ định
+thuốc tenofovir savi 300mg được chỉ định dùng để điều trị và dự phòng viêm gan b mạn tính.
+dùng thuốc phối hợp với các thuốc kháng trong phác đồ phối hợp điều trị và dự phòng hiv - 1.
+liều dùng
+dùng thuốc để điều trị viêm gan b mạn tính: uống 1 viên/ ngày, dùng thuốc liên tục từ 48 tuần.
+dùng thuốc phối hợp với thuốc khác để điều trị và dự phòng hiv - 1: uống 1 viên/ ngày.
+chú ý khi dùng thuốc tenofovir savi 300mg
+thuốc tenofovir savi 300mg có thể được đào thải qua sữa mẹ, do đó chống chỉ định dùng thuốc cho các bà mẹ đang cho con bú.
+phụ nữ có thai cần được bác sĩ cân nhắc chỉ định dùng thuốc để đảm bảo sức khỏe cho cả mẹ và em bé.
+bệnh nhân suy thận nên được kiểm tra chỉ số thanh thải creatinin trước khi dùng tenofovir savi 300mg.
+bệnh nhân dùng thuốc để điều trị bệnh viêm gan b mãn tính nên tuân thủ liều điều trị, việc dùng thuốc ngắt quãng có thể dẫn đến tình trạng gan bị tổn thương rất nghiêm trọng.
+do đó, với bất kì nguyên nhân nào phải ngừng điều trị viêm gan b bằng thuốc tenofovir savi 300mg, bệnh nhân cần được dùng thuốc lại sớm nhất có thể để đảm bảo chức năng gan cũng như hiệu quả điều trị.
+chú khi khi phối hợp tenofovir savi 300mg với các thuốc gây độc với thận khác nhau nsaid, kháng sinh aminoglycosid,...
+giá bán thuốc tenofovir savi 300mg
+hiện nay thuốc được đóng hộp 3 vỉ, mỗi vỉ 10 viên nén được bán với giá trên thị trường khoảng 220.000 đồng.
+tham khảo thêm một số chế phẩm chứa tenofovir disoproxil fumarate 300mg
+tenofovir stada 300mg được sản xuất tại công ty cổ phần dược phẩm savi.
+tenofovir disoproxil fumarate tablets (tenofovir mylan 300mg) của hãng dược phẩm mylan.
+các loại thuốc có chứa tenoforvir
+5.7.2 thuốc điều trị viêm gan b cho trẻ em entecavir stada 0.5mg
+thành phần - công dụng
+thuốc entecavir stada 0.5 mg chứa hoạt chất là entecavir hàm lượng tương ứng 0.5mg.
+entecavir sau khi vào cơ thể sẽ được chuyển hóa thành dạng có hoạt tính là entecavir triphosphat.
+entecavir
+triphosphat có công dụng ức chế enzym sao chép ngược của hbv, do đó kiểm soát được quá trình nhân lên của virus trong tế bào gan.
+hình ảnh entecavir stada 0.5mg
+chỉ định
+entecavir stada 0.5 mg được dùng để điều trị viêm gan b mãn tính ở người lớn khi:
+kháng lamivudine.
+sau khi thăm khám thấy sự nhân lên của virus hoạt động.
+tăng lên sự kéo dài chỉ số enzym gan trong máu.
+có bằng chứng mô bệnh học về viêm gan đang tiến triển.
+liều dùng
+người dùng uống entecavir stada 0.5 mg ít nhất 2 giờ sau khi ăn hoặc 2 giờ trước ăn.
+người lớn và trẻ em trên 16 tuổi bị viêm gan b mãn tính và chưa được điều trị với nucleotit: 1 viên entecavir stada 0.5 mg/ lần/ngày.
+người lớn và trẻ em trên 16 tuổi có tiền sử nhiễm viêm gan b trong máu khi dùng lamivudin hoặc có đột biến kháng thuốc lamivudine: 2 viên/ lần/ngày.
+lưu ý khi sử dụng
+phụ nữ mang thai, phụ nữ cho con bú, phụ nữ chuẩn bị đến kì sinh nở nên được cân nhắc trước khi dùng entecavir stada 0.5 mg.
+bệnh nhân bị nhiễm hiv không được khuyến cáo dùng thuốc.
+sau khi ngưng sử dụng thuốc entecavir stada 0.5 mg điều trị viêm gan b mãn tính, đã có ghi nhận bệnh viêm gan b mãn tính của bệnh nhân trầm trong hơn, do đó bệnh nhân cần được thăm dò chức năng gan thường xuyên và thực hiện liệu pháp chống viêm gan b nếu cần thiết.
+giá bán thuốc
+entecavir stada 0.5 mg
+entecavir stada 0.5 mg được sản xuất tại công ty tnhh ld stada-việt nam.
+thuốc được bán với giá khoảng 885.000 đồng/ hộp gồm 3 vỉ x 10 viên nén.
+5.7.3 cây thuốc kháng virus viêm gan b - cà gai leo
+cà gai leo
+là dược liệu có công dụng tăng cường thải độc cho gan, giúp lá gan khỏe mạnh.
+cà gai leo
+là sản phẩm giúp bảo vệ tế bào gan, hỗ trợ giảm men gan trong các bệnh lý viêm gan do virus, xơ gan, mề đay,...
+cà gai leo là dược liệu đã được chứng minh lâm sàng có công dụng bảo vệ tế bào gan hiệu quả.
+cây cà gai leo
+tuy nhiên một số nơi phổi phồng công dụng của sản phẩm giải độc gan từ cà gai leo, cho rằng có công dụng điều trị viêm gan b triệt để, điều trị xơ gan,... đây là những thông tin không chính xác!
+bệnh viêm gan virus b không thể chữa khỏi hoàn toàn.
+các sản phẩm chỉ có công dụng hỗ trợ điều trị các bệnh lý xơ gan, tăng cường thải độc cho gan chứ không có tác dụng loại bỏ virus viêm gan b ra ngoài cơ thể.
+do đó, người dùng bên cạnh việc sử dụng sản phẩm từ cà gai leo cũng nên có chế độ ăn uống, nghỉ ngơi điều độ cũng như dùng các thuốc điều trị để đảm bảo sức khỏe của mình.
+6
+thuốc kháng virus hpv
+6.1 các bệnh thường gặp do virus hpv gây ra
+hpv viết tắt của
+human papillomavirus
+.
+hpv
+có rất nhiều typ khác nhau, nhưng phổ biến nhất là các type sau:
+hai typ là hpv-1 và hpv-2 gây
+mụn cóc
+ở tay và chân.
+hai loại hpv 6 và 11 là nguyên nhân gây ra mụn cóc tại cơ quan sinh dục hay còn gọi là bệnh sùi mào gà.
+hpv 16 và 18 là hai typ nguy hiểm nhất bởi vì đây là nguyên nhân chính dẫn đến ung thư cổ tử cung.
+sùi mào gà do hpv gây nên
+6.2 thuốc điều trị bệnh do virus hpv
+hiện nay chưa có loại thuốc nào điều trị và đào thảo triệt để virus hpv ra ngoài cơ thể.
+các thuốc giới thiệu trên đây chỉ là những loại thuốc bôi ngoài, có tác dụng teo kích thước mụn rộp tại chỗ mà không có công dụng điều trị dứt điểm.
+virus vẫn có thể âm thầm tồn tại trong cơ thể và tái phát hoặc lây nhiễm cho bạn tình nếu quan hệ tình dục không an toàn.
+đối với người bị
+sùi mào gà
+do hpv, người bệnh có thể được can thiệp ngoại khoa như đốt laser cho tác dụng nhanh hơn dùng thuốc.
+bên cạnh đó để phòng ngừa, bệnh nhân có thể tiêm các loại vacxin để tiêm phòng ngừa hpv đó là vacxin phòng
+ung thư cổ tử cung
+( hpv 16, 18) và hpv gây ra
+sùi mào gà
+( hpv 6, hpv 11).
+mụn cóc do virus hpv gây nên
+6.3 lưu ý khi dùng thuốc trị hpv
+khi phát hiện mắc bệnh sùi mào gà, bệnh nhân nên giữ vệ sinh sạch sẽ cơ thể, đặc biệt là cơ quan sinh dục, quan hệ tình dục sử dụng bao
+cao su
+để phòng tránh lây nhiễm ra cộng đồng.
+người bệnh cũng nên đi khám tại cơ sở y tế định kỳ để tiên lượng mức độ nghiêm trọng của bệnh dùng các thuốc điều trị sớm và can thiệp ngoại khoa nếu cần thiết.
+việc phát hiện bệnh sớm cũng như dùng thuốc điều trị sớm sẽ giúp bệnh nhân tiết kiệm chi phí, thời gian cũng như giảm đau đớn khi bệnh sùi mào gà gây biến chứng.
+nếu xuất hiện biến chứng, bệnh nhân có thể được chỉ định đốt laser, phẫu thuật ngoại khoa cắt bỏ sùi mào gà,... để điều trị.
+trung tâm thuốc central pharmacy
+xin được giới thiệu một số loại thuốc dùng ngoài để điều trị mụn cóc và sùi mào gà cụ thể như sau:
+6.4 một số loại thuốc điều trị bệnh do virus hpv
+6.4.1 acid trichloracetic 80% trị sùi mào gà, mụn cóc
+thuốc acid trichloracetic 80% trị sùi mào gà có tốt không?
+acid trichloracetic 80% có thành phần hoạt chất chính là acid trichloracetic.
+acid tricloacetic là dẫn chất của axit axetic, trong đó ba nguyên tử hydro thay thế bằng nguyên tử clo.
+acid có công dụng ngăn cản quá trình sừng hóa tại vùng tổn thương, bào mòn và bong lớp da bị sừng hóa và giảm ph vết thương.
+do đó thuốc có công dụng là:
+thuốc có công dụng làm mềm da, giảm hiện tượng sừng hóa trên da, giúp các vẩy da chết bị bong ra.
+giảm tình trạng ngứa đồng thời còn giúp kháng viêm và sát khuẩn nhẹ nơi bị sùi mào gà.
+đồng
+thời thuốc còn giúp giữ ẩm cho vùng da chứa mụn khỏi tổn thương và viêm nhiễm bởi vi khuẩn, virus, nấm,...
+thuốc dùng để bôi ngoài da tại nơi có mụn có sinh dục trong bệnh sùi mào gà, mụn cóc thông thường,...
+hofnha rnh trichloracetic ( có ở bài trước rồi )
+chỉ định
+thuốc dùng để bôi ngoài da để điều trị bệnh mụn cóc trên cơ quan sinh dục khi bị sùi mào gà.
+điều trị mụn cơm, mụn cóc.
+cách dùng thuốc acid trichloracetic 80%
+làm sạch da bằng
+dung dịch
+vệ sinh, xà phòng và thấm khô bằng khăn mềm ẩm.
+người dùng chấm 1 - 2 giọt thuốc vừa đủ vào vùng da bị tổn thương.
+để thuốc trong vòng 5 phút để thuốc phát huy tác dụng.
+vết mụn cóc sinh dục sẽ khô lại sau khoảng 2 ngày điều trị.
+người dùng sử dụng thuốc liên tục khoảng 7 ngày lớp mụn sẽ bong ra hết.
+lưu ý khi sử dụng
+sử dụng thuốc acid trichloracetic 80% không đúng cách và không đúng liều chỉ định sẽ có nguy cơ bị bỏng, tổn thương da, gây sẹo,...
+do đó người dùng chỉ nên bôi thuốc vào vùng da cần điều trị, tuyệt đối không bôi thuốc lên vết bớt, mụn ruồi, niêm mạc mắt,...
+thuốc acid trichloracetic 80% giá bao nhiêu?
+thuốc acid trichloracetic 80% khoảng 240.000 đồng cho 1 lọ có thể tích là 15ml.
+6.4.2 podophyllin 25% của thái lan
+tác dụng và cơ chế
+podophyllin là hoạt chất chính có công dụng ức chế phân bào tại chỗ sự phát triển của tế bào mụn rộp sinh dục, diệt virus gây bệnh và giảm tình trạng ngứa, dày sừng, nổi mụn tại vết thương.
+chỉ định
+sử dụng podophyllin trong điều trị tại chỗ bệnh sùi mào gà, mụn cơm,...
+hình ảnh podophyllin 25% của thái lan
+cách dùng podophyllin 25
+thuốc podophyllin của thái lan được hướng dẫn sử dụng như sau:
+người dùng rửa sạch vùng tổn thương với nước sạch, nước muối sinh lý rồi lau khô bằng khăn ẩm.
+dùng tăm bông lấy khoảng 2 giọt thuốc và chấm nhẹ nhàng lên các vết mụn rộp.
+bạn chỉ nên dùng lượng vừa đủ và bôi tại chỗ tổn thương, không bôi quá rộng lên các vùng da khác làm xót và sưng nóng vùng da lân cận.
+để khô thuốc ít nhất 1 giờ sau đó mới dùng nước muối sinh lý để rửa lại.
+liều dùng được khuyến cáo là mỗi ngày bôi 1 - 2 lần, các lần bôi thuốc cách nhau ít nhất 6 giờ.
+dùng thuốc liên tục trong vòng 3 ngày, sau đó ngưng 4 ngày.
+nếu mụn rộp, mụn cơm chưa khỏi thì tiếp tục bôi theo liệu trình trên.
+thời gian bôi thuốc được khuyến cáo tối đa 5 tuần.
+lưu ý
+thuốc nên được bôi với hàm lượng dưới 0.5ml,/ngày, người dùng không bôi thuốc quá nhiều gây khô rát, bỏng da.
+bệnh nhân nên bôi thuốc lên vùng da tổn thương, không bôi lên niêm mạc, mắt,... và tổng bề mặt bôi thuốc trên ngày phải dưới 10cm2.
+cần rửa tay ngay sau khi dùng thuốc để tránh dây ra những vùng da khỏe mạnh gây kích ứng.
+trẻ em không được khuyến cáo dùng thuốc do làn da của trẻ rất mỏng, dễ bị bỏng, dễ tổn thương mà thuốc có tác dụng độc tế bào, do đó dùng thuốc trên trẻ dễ gây loét, tổn thương tế bào, thậm chí tử vong nếu dùng quá liều.
+phụ nữ có thai không được khuyến cáo dùng thuốc để tránh nguy cơ gây quái thai, dị dạng cho thai nhi.
+giá thuốc podophyllin 25 của thái lan
+thuốc podophyllin của thái lan có giá khoảng 55.000 đồng/lọ thể tích 15ml.
+7
+thuốc điều trị virus hiv
+7.1 nguyên nhân gây bệnh
+hiv
+là một loại
+retrovirus
+, sử dụng arn làm vật liệu di truyền, và có khả năng sao chép ngược và gây hội chứng suy giảm miễn dịch ở người.
+virus hiv và các chủng virus khác có chu kỳ sao chép tương tự như nhau.
+tuy nhiên điều làm khác biệt hiv với các loại virus khác khiến hiv nguy hiểm và không có thuốc đặc trị đó là hiv có sự phiên mã ngược từ arn thành adn nhờ enzym receiver transcriptase (rt).
+bệnh nhân bị hiv sẽ mắc hội chứng suy giảm miễn dịch do virus tấn công vào các tế bào miễn dịch của cơ thể, đặc biệt là t - cd4.
+hình ảnh virus hiv
+7.2 thuốc kháng virus hiv
+thuốc kháng virus hiv
+tên tiếng anh là
+anti retrovirus
+, viết tắt là
+arv
+.
+đến nay việc chữa khỏi hiv là điều không thể.
+các loại thuốc kháng hiv được dùng với mục đích:
+các thuốc kháng virus hiv được dùng để phòng lây nhiễm hiv.
+ngăn ngừa lây nhiễm hiv cũng như kéo dài sự sống cho bệnh nhân.
+kiểm soát sự nhân lên của virus trong cơ thể, chống sự tiến triển thành aids, kéo dài sự sống cho bệnh nhân.
+phục hồi chức năng miễn dịch, giảm khả năng mắc bệnh cơ hội ở bệnh nhân bị hiv.
+phân loại thuốc kháng virus hiv
+7.3 phân loại thuốc kháng virus hiv
+thuốc ức chế rt ( ức chế enzym sao chép ngược reverse transcriptase)
+được chia thành 2 loại:
+thuốc ức chế rt loại nucleotit
+, viết tắt là
+nrti.
+nhóm thuốc này gồm các thuốc như tenofovir (biệt dược viread, disoproxil), zidovudine (biệt dược retrovir), lamivudine (biệt dược epivir), abacavir (biệt dược ziagen), emtricitabine (biệt dược emtriva)...
+thuốc ức chế rt loại không nucleotid
+viết tắt là
+nrti
+.
+nhóm thuốc này gồm các thuốc như efavirenz (sustiva), etravirine (intelence),
+nevirapine
+viramune (viramune xr), rilpivirine (edurant).
+thuốc ức chế
+protease
+(pi)
+: nhóm thuốc gồm atazanavir (reyataz), darunavir (prezista), fosamprenavir (biệt dược lexiva), ritonavir (biệt dược norvir), saquinavir ( biệt dược invirase), tipranavir.
+nhóm ức chế tích hợp (insti)
+: raltegravir (isentress hoặc isentress hd), elvitegravir, dolutegravir.
+nhóm ức chế xâm nhập và ức chế hòa màng (ei & fi): maraviroc.
+phối hợp thuốc kháng arv
+phác đồ điều trị hiv sẽ được bao gồm từ 3 thuốc trở lên để hiệp đồng tác dụng điều trị cũng như giảm nguy cơ kháng thuốc.
+một số thuốc phối hợp các dạng hoạt chất như:
+lamivudine
+150mg + zidovudine 300mg (thuốc combivir).
+efavirenz
+600mg + emtricitabine 200mg + tenofovir disoproxil fumarate 300mg (thuốc atripla).
+zidovudine 300mg + lamivudin 150mg + nevirapin 200 mg (thuốc efeladi).
+thuốc dự phòng và điều trị nhiễm trùng cơ hội cũng được sử dụng như:
+thuốc điều trị bệnh do virus
+aciclovir
+.
+co-trimoxazol.
+thuốc điều trị bệnh do nấm.
+thuốc điều trị dự phòng lao
+isoniazid
+.
+7.4 tác dụng phụ khi dùng thuốc kháng virus hiv
+một số thuốc kháng hiv khác có thể gây một số tác dụng không mong muốn như:
+thuốc có thể gây độc tính với thận, rối loạn chức năng tế bào thận.
+giảm mật độ xương.
+trầm cảm, muốn tự sát.
+phát ban, độc tính cho gan, gây vàng da, vàng mắt
+nôn, buồn nôn, tiêu chảy.
+nằm mơ thấy ác mộng.
+mệt mỏi, kiệt sức.
+tuy nhiên để cân nhắc giữa lợi ích và rủi ro, người nhiễm hiv nên tuân thủ theo liều khuyến cáo.
+mệt mỏi khi uống thuốc kháng hiv
+7.5   tác dụng phụ của thuốc arv bao lâu thì hết?
+các tác dụng không mong muốn trên có thể có mức độ nặng nhẹ tùy cơ địa bệnh nhân.
+một số các tác dụng phụ trên xuất hiện thưa thớt sẽ tự biến mất sau vài tuần sử dụng.
+các tác dụng phụ nặng hơn có thể can thiệp bằng cách sử dụng thêm một số thuốc điều trị triệu chứng.
+7.6 thời gian điều trị thuốc kháng virus hiv cho bệnh nhân aids là bao lâu ?
+dùng thuốc kháng hiv cần được tiến hành hàng ngày và kéo dài đến trọn đời.
+việc dừng thuốc đột ngột cho bất kỳ lý do gì, hoặc quên liều, bỏ liều,... có thể dẫn đến những hệ lụy ảnh hưởng đến sức khỏe.
+7.7 giá thuốc arv
+chi phí điều trị hiv cho mỗi phác đồ là khác nhau.
+tuy nhiên các phác đồ thường phải phối hợp ít nhất 3 thuốc trở lên, cộng với việc phải uống thuốc
+arv
+suốt đời nên chi phí cho mỗi bệnh nhân là khá cao.
+trung bình giá thuốc cho mỗi bệnh nhân là hơn 4 triệu/ người/năm chưa kể xét nghiệm, dịch vụ.
+thuốc điều trị hiv được bán tại các phòng khám, nhà thuốc bệnh viện, hoặc nếu có đủ điều kiện, các thuốc arv còn được chỉ định điều trị cho bệnh nhân nhiễm hiv qua hình thức thanh toán bảo hiểm y tế.
+dưới đây là một số loại thuốc kháng hiv được sử dụng tại việt nam.
+7.8 lưu ý khi dùng thuốc arv
+người điều trị bằng thuốc vẫn phải phòng tránh nguy cơ lây nhiễm sang người khác.
+người bệnh điều trị cần phải đúng liều đúng giờ đều đặn hàng ngày.
+lịch uống thuốc cần được tuyệt đối tuân thủ để tránh nguy cơ nồng độ thuốc trong máu thấp, tăng khả năng xuất hiện đột biến của hiv.
+phụ nữ có thai kể cả được điều trị bằng thuốc arv cũng được khuyến cáo không cho con bú vì hiv có thể theo đường sữa mẹ và truyền sang con khi trẻ em bú.
+7.9 một số loại thuốc arv
+7.9.1 thuốc kháng hiv zidovudin stada 300mg
+thành phần - công dụng
+thuốc zidovudin stada 300mg có thành phần 1 viên bao gồm hoạt chất zidovudine có hàm lượng 300mg.
+phổ tác dụng: zidovudin tác dụng lên virus hiv làm ngăn cản sự nhân lên của virus.
+quá trình này xúc tác bởi enzyme reverse transcriptase (rt).
+các thuốc kháng hiv zidovudin thuộc loại ức chế rt, do đó làm quá trình tổng hợp adn của virus kết thúc sớm.
+thuốc zidovudin stada 300mg
+chỉ định
+thuốc được chỉ định cho bệnh nhân bị nhiễm hiv nhằm mục đích
+thuốc được dùng để kéo dài hơn sự tiến triển thành aids, tăng thời gian sống của bệnh nhân bị nhiễm hiv.
+đồng thời giảm nguy cơ tấn công của các bệnh cơ hội.
+thuốc dùng cho phụ nữ có thai bị nhiễm hiv để phòng nguy cơ lây nhiễm từ mẹ sang con.
+tác dụng phụ
+các tác dụng không mong muốn trên người dùng có thể là:
+trên hệ tạo máu: bệnh nhân bị suy tủy, thiếu máu, giảm bạch cầu,...
+trên da: nổi ban, dị ứng da, nổi mẩn đỏ,...
+trên tiêu hóa: viêm gan, đau bụng, buồn nôn,...
+trên hệ thần kinh: nhức đầu, mệt mỏi,...
+liều dùng
+liều dùng: 100 - 200mg x 3 - 4 lần/ngày.
+giá bán của zidovudin stada 300mg
+thuốc được sản xuất bởi công ty cổ phần liên doanh stada.
+thuốc  được bán với giá khoảng 480.000 đồng 1 hộp 60 viên.
+7.9.2 thuốc kháng virus hiv lamzidivir
+thành phần - công dụng
+thuốc lamzidivir bao gồm các thành phần hoạt chất là:
+lamivudin: 150mg
+zidovudine: 300mg
+thuốc lamzidivi
+lamivudin
+có công dụng ức chế enzym rt - enzyme sao chép ngược của virus.
+thuốc sau khi vào cơ thể sẽ chuyển thành dạng có hoạt tính là triphosphat.
+hoạt chất gây kết thúc tổng hợp adn của virus do đó hạn chế sự nhân lên của virus trong tế bào vật chủ.
+sau khi vào cơ thể, zidovudin chuyển thành triphosphat có hoạt tính.
+trong quá trình tổng hợp adn, zidovudin cạnh tranh với thymidine triphosphat của rt và kết quả là ức chế sự sao chép của virus.
+chỉ định
+phối hợp với các thuốc kháng trong điều trị nhiễm hiv ở người lớn và trẻ em trên 12 tuổi.
+liều dùng - cách dùng
+người lớn và trẻ em trên 12 tuổi: uống trọn 1 viên/lần x 2 lần mỗi ngày sau khi ăn.
+tác dụng không mong muốn
+mệt mỏi, đau đầu, khó chịu.
+nôn, tiêu chảy.
+phát ban, dị ứng.
+nhiễm acid lactic.
+gan to, nhiễm mỡ gan.
+giá bán thuốc thuốc lamzidivir
+thuốc lamzidivir được đóng hộp 5 vỉ x 6 viên nén bao phim, được sản xuất tại công ty cổ phần stada - việt nam.
+thuốc được bán với giá khoảng 450.000 đồng/ hộp.
+7.9.3 thuốc ricovir em
+thành phần - công dụng
+thành phần của thuốc ricovir em bao gồm:
+tenofovir disoproxil fumarate có hàm lượng tương ứng là 300mg.
+emtricitabine có hàm lượng tương ứng là 200mg.
+emtricitabine và tenofovir disoproxil fumarate đều là tiền chất, khi vào cơ thể sẽ bị chuyển hóa thành emtricitabine trisphosphate và tenofovir diphosphate có tác dụng dược lý.
+hai hoạt chất có tác dụng làm kết thúc sớm quá trình nhân lên của virus hiv-1 thông qua ức chế enzym sao chép ngược.
+hình ảnh thuốc ricovir em
+chỉ định
+thuốc dùng để điều trị nhiễm hiv cho bệnh nhân trên 18 tuổi.
+thuốc được khuyến cáo dùng để hỗ trợ điều trị cho người mắc bệnh viêm gan b mạn tính.
+dự phòng trước phơi nhiễm hiv.
+liều dùng
+thuốc được chỉ định uống 1 viên/ lần/ngày vào một thời điểm trong ngày.
+tác dụng không mong muốn
+sưng mắt, sưng môi.
+đau khớp, nóng rát, tê ngứa tay.
+tăng chất béo trong máu.
+tăng mỡ thừa trong cơ thể.
+sổ mũi, mất ngủ,...
+ảnh hưởng đến sự tăng trưởng của trẻ em.
+giá bán
+thuốc được sản xuất tại hãng được mylan.
+trên thị trường thuốc ricovir em được bán với giá khoảng 720.000 đồng/ hộp gồm 30 viên nén.
+8
+thuốc kháng virus hô hấp
+biến đổi khí hậu ngày càng diễn biến phức tạp, ô nhiễm môi trường gia tăng khiến các bệnh lây qua đường hô hấp ngày càng phổ biến hơn.
+trong số đó, cúm mùa là bệnh dễ bị nhất, đặc biệt trong thời tiết  đông - xuân.
+8.1 nguyên nhân gây bệnh cúm
+cúm gây ra bởi
+virus influenza typ a và b
+.
+các loại virus cúm với các loại biến thể khác nhau xuất hiện thường xuyên.
+tại việt nam, thường gặp các bệnh do cúm gây ra như: cúm a h1n1 (virus cúm lợn), cúm a h3n2,...
+dấu hiệu của bệnh cúm
+8.2 đường lây truyền cúm
+virus cúm
+có thể chứa trong giọt bắn của người mắc bệnh, lan truyền trong không khí và xâm nhập vào người khác khi nói chuyện, hắt hơi,...
+chạm vào đồ vật dính virus cũng là nguyên nhân bị cúm.
+cúm có thể dễ bị nhầm lẫn sang
+cảm lạnh
+, do đó người dân rất chủ quan và không điều trị kịp thời.
+tuy nhiên bệnh có thể gây các biến chứng nguy hiểm, đặc biệt với các trường hợp bị suy giảm miễn dịch, mắc các bệnh nền mãn tính,... thậm chí dẫn đến tử vong.
+phụ nữ có thai bị mắc cúm trong ba tháng đầu có thể gây sảy thai, lưu thai, dị tật thai nhi.
+8.3 các loại thuốc trị cúm
+cục quản lý thực phẩm và dược phẩm (fda) đã cấp phép cho 4 loại thuốc với các hoạt chất tương ứng dưới đây có công dụng để điều trị cúm bao gồm:
+thuốc
+tamiflu
+có hoạt chất oseltamivir phosphate.
+thuốc relenza có hoạt chất zanamivir.
+thuốc rapivab có hoạt chất là peramivir.
+thuốc xofluza có hoạt chất là baloxavir marboxil.
+tại việt nam, bộ y tế cấp phép cho hai thuốc được lưu hành điều trị cúm là tamiflu và relenza.
+8.4 lưu ý khi dùng thuốc điều trị cúm
+mặc dù thời tiết ngày càng diễn biến phức tạp, ô nhiễm không khí gia tăng khiến
+bệnh cúm
+trở nên phổ biến và dễ bùng dịch hơn.
+nhiều người dân vì thế mà lo lắng tình trạng sức khỏe, tuy nhiên, việc sử dụng thuốc tamiflu để phòng dịch cúm không thể tự ý sử dụng mà cần có sự thăm khám và kê đơn thuốc từ bác sĩ.
+tiêm phòng vaccien cúm hàng năm là cách phòng ngừa bệnh cúm hiệu quả nhất.
+việc dùng thuốc điều trị cúm không được dùng để thay thế vaccine phòng cúm, do đó người dân không nên tự ý mua thuốc và sử dụng để tránh nguy cơ tai biến gây ảnh hưởng đến sức khỏe, đồng thời gia tăng tỷ lệ kháng thuốc trong cộng đồng.
+8.5 một số loại thuốc trị cúm
+8.5.1 thuốc kháng virus cúm a tamiflu 75mg
+thành phần - công dụng
+tamiflu có thành phần hoạt chất chính là oseltamivir.
+neuraminidase là loại enzim tham gia vào quá trình phá vỡ màng tế bào vật chủ, phóng thích virus từ tế bào vật chủ ra ngoài để tiếp tục xâm nhiễm vào các tế bào lành khác.
+oseltamivir
+khi vào cơ thể chuyển thành dạng có hoạt tính là oseltamivir carboxylate, có công dụng ức chế enzym neuraminidase, ngăn cản quá trình nhân rộng của virus, khiến virus không thể gây bệnh cho các tế bào khác.
+thuốc tamiflu 75mg
+chỉ định
+tamiflu được dùng để điều trị cúm a và b.
+thuốc dùng để dự phòng nhiễm cúm a, cúm b.
+liều dùng
+điều trị cúm a và cúm b cho người lớn: uống 2 lần/ ngày, mỗi lần 1 viên tamiflu 75mg trong 5 ngày liên tục.
+dự phòng cúm a và cúm b cho người lớn: uống 1 lần/ ngày, mỗi lần 1 viên tamiflu 75mg trong 7 ngày liên tục.
+liều dùng cho trẻ em sẽ được chuyên gia y tế tính toán theo cân nặng của trẻ và chỉ định dùng phù hợp.
+thuốc được bào chế dưới dạng viên nang, khu uống người dùng nên nuốt trọn viên thuốc với nước đun sôi để nguội.
+trường hợp đặc biệt người dùng không thể nuốt trọn viên, bạn có thể mở viên nang, hòa tan toàn bộ lượng bột với nước hoa quả, nước ép trái cây,... để giảm bớt mùi vị khó chịu của dược chất khi uống.
+tác dụng phụ
+buồn nôn, đau đầu.
+đau bụng.
+mệt mỏi, uể oải.
+dị ứng trên da.
+lưu ý khi dùng
+tamiflu được chỉ định phòng nhiễm virus cúm a, cúm b trong trường hợp tiêm vaccine phòng cúm không khả dụng, bệnh nhân đang nằm trong vùng dịch cúm hoặc tiếp xúc với bệnh nhân cúm.
+lúc này, người bệnh nên được dùng tamiflu càng sớm càng tốt, hiệu quả đem lại tốt nhất trong khoảng 48 giờ kể từ khi tiếp xúc với bệnh nhân cúm.
+đối với bệnh nhân cần sử dụng thuốc tamiflu để điều trị, thời điểm vàng để sử dụng thuốc là trong vòng 48h kể từ khi xuất hiện những triệu chứng đầu tiên của bệnh cúm để đảm bảo hiệu quả sử dụng.
+giá bán
+thuốc được sản xuất bởi hãng dược phẩm roche.
+trên thị trường thuốc đang được bán với giá khoảng 800.000 đồng/ hộp gồm 1 vỉ x 10 viên nang.
+8.5.2 thuốc anaferon for children
+thành phần - công dụng
+thuốc có chứa thành phần hoạt chất chính là kháng thể kháng interferon gamma.
+thuốc có công dụng kích thích cơ thể sinh ra đáp ứng miễn dịch, do đó tăng sinh kháng thể chống lại virus gây bệnh.
+thuốc anaferon for children
+chỉ định
+dự phòng và điều trị nhiễm virus đường hô hấp cấp tính (như bệnh cúm) và nhiễm virus cấp tính khác.
+phối hợp cùng các thuốc khác để điều trị nhiễm herpes virus.
+dùng cùng thuốc khác để điều trị bệnh nhiễm khuẩn.
+phối hợp điều trị suy giảm miễn dịch thứ phát.
+liều dùng
+thuốc kháng virus anaferon dùng cho trẻ từ 1 tháng tuổi trở lên.
+thuốc nên được dùng lúc khi đói với liều dùng:
+người lớn: ngậm 1 viên trong miệng đến khi tan hoàn toàn.
+trẻ từ 1 tháng đến 3 tuổi: hòa tan viên trong 1 thìa canh nước rồi cho trẻ uống.
+bệnh nhân viêm đường hô hấp trên, nhiễm cúm, nhiễm heroes, viêm dây thần kinh, nhiễm trùng đường ruột:
+ngày đầu tiên: 2 giờ đầu, mỗi 30 phút uống 1 viên nén.
+các giờ còn lại dùng 3 viên chia đều trong khoảng thời gian bằng nhau.
+ngày thứ 2 đến khi hồi phục hoàn toàn: dùng 1 viên/lần x 3 lần/ ngày.
+dự phòng trong mùa dịch: dùng mỗi ngày 1 viên, thời gian dùng thuốc là 1-3 tháng.
+bệnh nhân bi
+herpes sinh dục
+cấp tính
+từ 1-3 ngày đầu, mỗi lần 1 viên, ngày 8 lần, khoảng cách giữa các lần dùng thuốc là như nhau.
+sau đó giảm thành 1 viên/lần x 4 lần/ ngày.
+sử dụng trong ít nhất 3 tuần.
+dự phòng tái nhiễm herpes mãn tính: dùng mỗi ngày 1 viên, thời gian dùng thuốc tùy từng bệnh nhân.
+điều trị và dự phòng suy giảm miễn dịch khi bệnh nhân bị nhiễm khuẩn: dùng mỗi ngày 1 viên.
+lưu ý khi sử dụng
+bệnh nhi dưới 1 tháng không được khuyến cáo dùng thuốc.
+thuốc được bào chế dưới dạng viên nén phân tán trong miệng do đó người dùng nên ngậm viên thuốc thay vì uống trực tiếp viên nén để đảm bảo hiệu quả dùng thuốc.
+giá bán
+thuốc anaferon sản xuất tại công ty merceria medica holding - nga và được đóng hộp 20 viên/ vỉ và được bán trên thị trường với giá khoảng 130.000 đồng/ hộp.
+9
+thuốc điều trị virus sởi
+9.1 nguyên nhân gây bệnh sởi
+bệnh sởi
+tên tiếng anh là
+measles
+.
+bệnh là bệnh lý truyền nhiễm cấp tính gây ra bởi virus paramyxoviridae.
+hình ảnh người bị bệnh sởi
+9.2 thuốc điều trị sởi
+hiện nay chưa có thuốc đặc trị bệnh sởi.
+có khoảng 90% bệnh nhân bị sởi tự khỏi mà không cần dùng thuốc sau khoảng 7-10 ngày và khoảng 10% bệnh nhân xuất hiện các biến chứng.
+các thuốc được dùng để hỗ trợ điều trị triệu chứng cho bệnh nhân sởi gồm:
+bổ sung nước, điện giải cho bệnh nhân.
+không truyền dịch khi bệnh nhân bị viêm phổi, viêm não hoặc viêm cơ tim.
+bổ sung
+vitamin a
+, khoáng chất, bổ sung dinh dưỡng đầy đủ.
+sử dụng các
+thuốc hạ sốt
+nếu bệnh nhân sốt cao.
+giữ vệ sinh cơ thể, đặc biệt da, mắt, miệng, họng.
+thuốc hạ sốt được dùng khi bệnh nhân sốt cao
+9.3 thuốc điều trị biến chứng của bệnh sởi
+trong trường hợp bệnh sởi có bội nhiễm vi khuẩn, dùng kháng sinh để ngăn ngừa lở loét, bội nhiễm trên da.
+bệnh nhân bị viêm màng não cấp tính: điều trị duy trì chức năng sống.
+thuốc chống co giật như
+phenobarbital
+hoặc
+diazepam
+.
+chống phù não bằng cách thở máy, thở oxy qua mũi, truyền mannitol.
+chống suy hô hấp bằng cách làm thông đường thở, thở oxy nếu cần, đặt nội khí quản khi bệnh nhân có cơn ngừng thở hoặc thở oxy thất bại.
+tiêm thuốc
+dexamethason
+0.5mg/kg/ngày sớm nhất ngay sau khi bệnh nhân rối loạn ý thức.
+dùng immunoglobulin nếu có điều kiện.
+10
+thuốc điều trị quai bị
+10.1 nguyên nhân gây bệnh quai bị
+cũng như sởi, quai bị là bệnh lý gây ra bởi virus mumps virut, thuộc họ paramyxoviridae.
+bệnh gây các triệu chứng như sốt cao, đau đầu, sưng to một hay bên hàm, tuyến nước bọt đau,...
+bệnh lây truyền qua đường hô hấp qua giọt bắn từ nước bọt, ho, hắt hơi, khạc nhổ,... do đó cần có biện pháp cách ly với người xung quanh, ăn uống riêng bát đũa,...
+hình ảnh người bị bệnh quai bị
+10.2 bệnh quai bị uống thuốc gì?
+hiện nay chưa có thuốc điều trị đặc hiệu bệnh quai bị, các thuốc được dùng chủ yếu làm giảm các triệu chứng, giảm đau nhức cho bệnh nhân, cụ thể là:
+nước
+muối 0.9% súc miệng hàng ngày.
+dùng thuốc hạ sốt như
+paracetamol
+,
+ibuprofen
+nếu bệnh nhân sốt cao trên 38.5 độ.
+cho bệnh nhân sử dụng thuốc an thần nhẹ rotunda.
+sử dụng thêm các loại vitamin, nước ép chứa vitamin b,
+vitamin c
+để tăng cường đề kháng.
+người bị bệnh quai bị nên bổ sung các thực phẩm chứa nhiều vitamin c
+với trường hợp bệnh nhân nam bị sưng tinh hoàn, viêm tinh hoàn, có thể được chỉ định uống thuốc kháng viêm ibuprofen.
+sau đó dùng
+vitamin e
+sau khi được điều trị đỡ sưng đau để tăng chất lượng tinh trùng.
+sử dụng ibuprofen cho bệnh nhân bị quai bị
+11
+thuốc kháng virus corona
+corona từ lâu được tìm thấy với 7 loại gây bệnh ở người và động vật có vú.
+trong số đó,
+sars-cov-2
+là chủng
+virus corona
+gây ra các bệnh lý hô hấp trên người gây nhiễm trùng đường hô hấp trên như xoang, mũi, họng và đường hô hấp dưới như khí quản, phổi.
+hầu hết các bệnh nhân sau khi nhiễm bệnh do virus sars-cov-2 có tên là covid-19 trở thành cơn đại dịch gây ám ảnh và thiệt hại nặng nề về người và của cho toàn thế giới.
+cuộc chạy đua tìm ra loại vaccine được xem là mối quan tâm hàng đầu của các quốc gia trên toàn thế giới.
+cộng với đó là càng ngày càng xuất hiện nhiều chủng đột biến của coronavirus khiến việc tìm ra vaccine ngày càng khó khăn.
+thuốc điều trị virus corona của nga
+11.1 thuốc điều trị virus corona của nga
+tháng 11/2020, lô vaccine covid 19 nga là sputnik v đã được đưa vào tiêm chủng hàng loạt.
+chiến lược tiêm chủng kháng sinh ban đầu được thực hiện với người có nguy cơ lây nhiễm sá covi 2 cao nhất đó là các y sĩ, bác sĩ, sau đó sẽ được mở rộng trên nhiều nhóm người khác có nguy cơ lây nhiễm thấp hơn.
+đây là tín hiệu đáng mừng đối với các quốc gia trên thế giới, dó đó đơn đặt hàng vacxin sputnik v liên tục tăng nhanh.
+11.2 vắc xin covid-19 nano covax của việt nam
+tại việt nam, công ty cổ phần công nghệ dược nanogen là công ty tiên phong trong nghiên cứu và sản xuất vaccine.
+bộ y tế đang phê duyệt cho phép thử nghiệm hứa hẹn sẽ mang lại nhiều bước tiến mới trong công cuộc phòng chống đại dịch thế kỷ này.
+vắc xin covid-19 nano covax của việt nam
+12
+cách phòng bệnh do virus
+12.1 phòng bệnh đặc hiệu: vaccine
+nhiễm trùng do vi khuẩn có thể được chỉ định điều trị bằng các loại
+thuốc kháng sinh
+, tuy nhiên nhiễm virus cần phải tiêm phòng vacxin hoặc uống thuốc kháng virus.
+hiện nay, vaccine là biện pháp hữu hiệu nhất để phòng ngừa sự tấn công của virus.
+hiện nay có nhiều loại vacxin phòng các bệnh gây ra bởi virus như:
+bệnh cúm.
+sởi
+- quai bị - rubella.
+virus viêm gan a, viêm gan b.
+thủy đậu.
+viêm não nhật bản.
+bệnh lây lan qua đường tình dục và ung thư cổ tử cung do hpv.
+bệnh dại.
+tiêm phòng vaccien là biện pháp phòng bệnh đặc hiệu nhất
+thuốc kháng virus được điều trị các bệnh như herpes, viêm gan b, cúm, zona, thủy đậu,... để ức chế sự phát triển của virus trong cơ thể, làm chậm quá trình phát triển của bệnh, ngừa nguy cơ tái phát và biến chứng.
+một điều chú ý rằng kháng sinh không thể tiêu diệt được virus, do đó bệnh nhân cần được xét nghiệm và chẩn đoán tìm nguyên nhân để có hướng dùng thuốc thích hợp.
+12.2 phòng bệnh không đặc hiệu
+kể cả đã được tiêm phòng, người bệnh cũng nên chủ động đi khám và xét nghiệm nếu có dấu hiệu bất thường.
+khi biết nhiễm virus, hãy chủ động phòng tránh lây lan bằng cách phát hiện sớm và cách ly để bảo vệ những người xung quanh và cộng đồng.
+vệ sinh nơi ở thường xuyên.
+sử dụng đầy đủ chất dinh dưỡng để tăng cường hệ miễn dịch chống lại virus gây bệnh.
+13
+tài liệu tham khảo
+[1]
+điểm tin y tế ngày 30/3/2019
+, truy cập ngày 16/01/2020.
+1.
+giáo trình dược lý học, tập 2, nhà xuất bản y học, 2012, trang 230-242, truy cập ngày 18/01/2020.
+2.
+hướng dẫn điều trị và chăm sóc hiv/aids
+3.
+bệnh cúm mùa và các thuốc trị
+, truy cập ngày 15/01/2020.
+4.
+bệnh viêm gan b
+, truy cập ngày 15/01/2020.
+5.
+virus herpes simplex
+, truy cập ngày 15/01/2020.
+6.
+thuốc kháng vi rút cúm (cúm) và thông tin liên quan
+, truy cập ngày 16/01/2020.
+trên đây là những thông tin cần thiết về thuốc điều trị virus hy vọng có thể giúp ích được cho bạn đọc để bảo vệ sức khỏe cho bản thân và gia đình.
+xem thêm chi tiết
+có tổng:
+352
+sản phẩm được tìm thấy
+sắp xếp theo
+giá cao đến thấp
+giá thấp đến cao
+bán chạy
+acyclomed 5%
+liên hệ
+dạng bào chế:
+kem bôi da
+đóng gói:
+hộp 1 tuýp x 10g
+hoạt chất:
+aciclovir (acyclovir)
+thêm vào giỏ
+mua ngay
+aciclovir 200mg minh dân
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+aciclovir (acyclovir)
+tư vấn ngay
+agifovir-f
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+efavirenz, lamivudine, tenofovir
+tư vấn ngay
+juzeta 25mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+tenofovir
+tư vấn ngay
+pms-tenofovir 300mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+chai 30 viên
+hoạt chất:
+tenofovir
+tư vấn ngay
+acypes 800
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+aciclovir (acyclovir)
+tư vấn ngay
+acypes 200
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+aciclovir (acyclovir)
+tư vấn ngay
+brydalvif 25mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+tenofovir
+tư vấn ngay
+tinfoacy 5%
+liên hệ
+dạng bào chế:
+kem bôi da
+đóng gói:
+hộp 1 tuýp x 5g
+hoạt chất:
+aciclovir (acyclovir)
+thêm vào giỏ
+mua ngay
+entecavir savipharm 0,5mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+entecavir
+tư vấn ngay
+entecavir savi 1mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+entecavir
+tư vấn ngay
+aciclovir 200mg tipharco
+liên hệ
+dạng bào chế:
+viên nén phân tán
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+aciclovir (acyclovir)
+tư vấn ngay
+hetavir 5%
+liên hệ
+dạng bào chế:
+kem bôi da
+đóng gói:
+hộp 1 tuýp x 5g
+hoạt chất:
+aciclovir (acyclovir)
+thêm vào giỏ
+mua ngay
+aciwale
+liên hệ
+dạng bào chế:
+kem dùng ngoài da
+đóng gói:
+hộp 1 tuýp 15g
+hoạt chất:
+aciclovir (acyclovir)
+thêm vào giỏ
+mua ngay
+acyclovir 200mg domesco
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+aciclovir (acyclovir)
+tư vấn ngay
+mebeclog 5%
+liên hệ
+dạng bào chế:
+kem bôi da
+đóng gói:
+hộp 1 tuýp x 5g
+hoạt chất:
+aciclovir (acyclovir)
+thêm vào giỏ
+mua ngay
+medskin clovir 200mg
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 5 vỉ x 10 viên
+hoạt chất:
+aciclovir (acyclovir)
+tư vấn ngay
+maxxemva 200
+liên hệ
+dạng bào chế:
+viên nang cứng
+đóng gói:
+hộp 1 vỉ x 10 viên
+hoạt chất:
+emtricitabine
+tư vấn ngay
+agimidin 100mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+3 vỉ x 10 viên
+hoạt chất:
+lamivudine
+tư vấn ngay
+lamidac 100
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 1 vỉ x 10 viên
+hoạt chất:
+lamivudine
+tư vấn ngay
+hỏi đáp về chuyên mục (1 câu hỏi)
+12
+thích
+tôi bị viêm gan b. tôi đã để lại số điện thoại, xin nhà thuốc tư vấn cho tôi nên dùng thuốc nào.
+cảm ơn nhà thuốc
+bởi:
+đỗ hậu
+vào
+14/12/2020 2:26:31 ch
+thích
+(
+12
+)
+trả lời
+khách hàng đánh giá
+(quy định duyệt bình luận)
+4
+/
+5
+1
+(
+1
+nhận xét)
+5
+0%
+4
+100%
+3
+0%
+2
+0%
+1
+0%
+chia sẻ nhận xét
+đánh giá và nhận xét
+ta
+nguyễn thế anh
+05-11-2020
+điểm đánh giá:
+4
+/
+5
+có thuốc nào điều trị dứt điểm viêm gan b không bác sĩ ơi
+trả lời
+cảm ơn (
+22
+)

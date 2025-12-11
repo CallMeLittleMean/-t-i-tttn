@@ -1,0 +1,430 @@
+phân loại thuốc ức chế miễn dịch trong bệnh dị ứng và tự miễn theo bộ y tế 11/20
+
+cập nhật lần cuối:
+thứ sáu, 21/11/2025 16:57 ch
+, 3 phút đọc
+nếu phát hiện nội dung không chính xác, vui lòng phản hồi thông tin cho chúng tôi
+tại đây
+trungtamthuoc.com
+- thuốc ức chế miễn dịch được coi là giải pháp trong điều trị bệnh tự miễn xảy ra khi hệ miễn dịch hoạt động quá mức.
+tuy nhiên đây là nhóm thuốc có cơ chế hoạt động phức tạp, người bệnh có thể gặp nhiều tác dụng phụ khi điều trị.
+hãy cùng trung tâm thuốc tìm hiểu về các nhóm thuốc ức chế miễn dịch và những lưu ý khi sử dụng thuốc trong bài viết bên dưới.
+1
+thuốc ức chế miễn dịch là gì?
+đáp ứng miễn dịch là cơ chế tự nhiên của cơ thể bao gồm miễn dịch bẩm sinh và miễn dịch thích ứng, nhằm bảo vệ chống lại các tác nhân gây bệnh như vi khuẩn, virus, nấm, ký sinh trùng, và các tế bào bất thường.
+khi đáp ứng miễn dịch bình thường, vật chủ sẽ được bảo vệ khỏi tác nhân gây bệnh mà không gây sự tổn thương nào cho cơ thể.
+tuy nhiên nếu đáp ứng này bất thường, gây ra tổn thương các mô và cơ quan trong phản ứng quá mẫn hay bệnh tự miễn khi xảy ra phản ứng chống lại kháng nguyên tự thân.
+ngoài ra, có thể hệ miễn dịch suy yếu hoặc mất khả năng bảo vệ cơ thể.
+thuốc ức chế miễn dịch là gì?
+thuốc ức chế miễn dịch là các loại thuốc được sử dụng để ức chế hoặc làm giảm hoạt động của hệ thống miễn dịch.
+chúng thường được sử dụng trong điều trị bệnh tự miễn, viêm nhiễm hoặc để ngăn ngừa hiện tượng thải ghép sau cấy ghép nội tạng.
+thuốc giúp điều chỉnh hệ thống miễn dịch trở lại bình thường khi chúng hoạt động quá mức, nhưng cũng tăng nguy cơ nhiễm nấm, vi khuẩn, virus.
+thuốc ức chế miễn dịch có thể phân loại thành 4 nhóm chính, cụ thể:
+ức chế bộc lộ gen của cytokine: corticosteroids
+nhóm gây độc tế bào: bao gồm nhóm alkylating hóa và nhóm chống chuyển hóa.
+các thuốc ức chế calcineurin: cyclosporine, tacrolimus
+các kháng thể ức chế miễn dịch: kháng thể đa dòng, kháng thể đơn dòng.
+===> xem thêm bài viết:
+tổng quan về thuốc kháng viêm và các loại thuốc kháng viêm
+2
+thuốc ức chế miễn dịch có tác dụng gì?
+thuốc ức chế miễn dịch thường được dùng để ngăn ngừa và kiểm soát các phản ứng miễn dịch quá mức có thể gây hại cho cơ thể.
+các tác dụng chính của thuốc bao gồm:
+tác dụng thuốc ức chế miễn dịch
+ngăn ngừa thải ghép: sử dụng sau khi ghép tạng (tim, gan, thận, phổi) để ngăn hệ miễn dịch tấn công và đào thải cơ quan mới.
+điều trị bệnh tự miễn: làm giảm phản ứng tự miễn trong các bệnh như
+viêm khớp dạng thấp
+, lupus ban đỏ, vẩy nến, bệnh viêm ruột (crohn và viêm loét đại tràng).
+giảm viêm và dị ứng nặng: điều trị viêm da dị ứng nặng, hen suyễn nặng hoặc viêm mạch máu.
+điều trị một số bệnh ung thư: một số thuốc ức chế miễn dịch được sử dụng như phương pháp hóa trị trong điều trị ung thư máu.
+3
+thuốc ức chế miễn dịch corticoid
+các thuốc nhóm corticoid thường dùng phổ biến như thuốc ức chế miễn dịch
+medrol
+(methyprednisone) hay
+prednisone
+hoặc
+prednisolone
+.
+cơ chế chung của thuốc là ức chế gene các yếu tố gây viêm, tăng hoạt động các gene kháng viêm, dẫn đến ức chế tổng hợp cytokine gây viêm.
+thuốc corticoid
+chỉ định
+ứng dụng trong điều trị các bệnh tự miễn như
+lupus ban đỏ hệ thống
+, viêm khớp dạng thấp,
+bệnh mô liên kết hỗn hợp
+, viêm da cơ, thiếu máu
+tan máu tự miễn
+, xuất huyết giảm tiểu cầu, hen phế quản.
+tác dụng phụ
+các tác dụng phụ liên quan đến sử dụng thuốc lâu dài như tăng nguy cơ loét dạ dày, tăng đường huyết,
+rối loạn lipid máu
+, khó ngủ, thay đổi tâm trạng, hội chứng
+cushing
+, tăng nguy cơ nhiễm trùng, chậm lành vết thương,
+loãng xương
+, suy thượng thận.
+4
+thuốc ức chế calcineurin
+thuốc hoạt động bằng cách ức chế enzyme calcineurin, ngăn chặn hoạt động của tế bào lympho t, từ đó giảm đáp ứng miễn dịch.
+trong nhóm này, 2 thuốc thường gặp là
+cyclosporine
+và tacrolimus.
+thuốc ức chế calcineurin
+4.1 thuốc ức chế miễn dịch cyclosporine
+thuốc ức chế miễn dịch cyclosporine là một chất ức chế calcineurin, liên kết với protein trong tế bào lympho và ức chế quá trình sản xuất interleukin-2 (il-2), một yếu tố cần thiết để kích hoạt tế bào t. thuốc được chỉ định dùng chống thải ghép cấp, điều trị viêm khớp dạng thấp, vảy nến,
+hội chứng thận hư
+, hen nặng phụ thuộc corticoid, đái tháo đường tuýp 1.
+liều dùng thông thường 100 - 400 mg/ngày chia 2 liều và uống một thời điểm nhất định.
+tác dụng phụ
+tác dụng phụ thường gặp phụ thuộc vào liều dùng, các triệu chứng thường gặp như độc tính thận,
+tăng huyết áp
+, tăng
+kali
+máu, rậm lông, đau đầu, buồn nôn, tiêu chảy, suy giảm chức năng gan, thận, tăng nguy cơ nhiễm trùng, tăng nguy cơ nhiễm trùng.
+4.2 thuốc tacrolimus
+thuốc
+tacrolimus
+được chỉ định trong trường hợp
+viêm da cơ địa
+,
+vảy nến
+tại chỗ.
+thường gặp ở dạng kem bôi có liều dùng phụ thuộc vào tình trạng bệnh.
+tác dụng phụ
+các tác dụng phụ thường gặp như rối loạn tiêu hoá, tăng huyết áp, đau đầu, run tay chân, độc tính với thận, tăng đường máu, tăng kali máu, tăng huyết áp.
+5
+thuốc gây độc tế bào
+5.1 nhóm alkylating hóa (cyclophosphamide)
+cyclophosphamide
+là một thuốc alkyl hóa có khả năng liên kết cộng hóa trị với adn trong tế bào, làm thay đổi cấu trúc adn và ngăn chặn quá trình sao chép, từ đó làm giảm sự tăng sinh tế bào.
+thuốc được chỉ định trong trường hợp thiếu máu tan máu, lupus ban đỏ hệ thống, ung thư, viêm khớp dạng thấp, viêm đa cơ…
+thuốc cyclophosphamide
+liều dùng
+liều uống 2mg/kg/ngày, uống 1 liều duy nhất vào buổi sáng với nhiều nước.
+liều truyền tĩnh mạch được áp dụng cho viêm cầu thận lupus 0,5 g - 1g/m2 hàng tháng trong 6 tháng liên tục, theo hướng dẫn của phác đồ bác sĩ cụ thể.
+tác dụng phụ:
+thường xảy ra khi dùng liều cao
+cyclophosphamide
+như giảm bạch cầu, viêm bàng quang, rụng tóc, độc tính gan và tim, ung thư thứ phát, buồn nôn và nôn, rối loạn điện giải.
+5.2 thuốc chống chuyển hóa azathioprine
+azathioprine
+là tiền chất được chuyển hóa thành 6-mercaptopurine (6-mp) trong cơ thể, sau đó 6-mp ức chế tổng hợp purine, làm cản trở sự phát triển và hoạt động của tế bào lympho t và b. thuốc được chỉ định trong viêm cầu thận tăng sinh cấp, lupus ban đỏ, viêm khớp dạng thấp, viêm cơ tự miễn…
+thuốc azathioprine
+liều dùng bắt đầu từ liều 1mg/kg/ngày, sau đó tăng dần lên 2mg - 3 mg/kg/ngày.
+tác dụng phụ
+các phản ứng phụ như ức chế tủy xương, buồn nôn, nhiễm trùng, sốt, rối loạn chức năng gan
+5.3 thuốc ức chế miễn dịch methotrexate
+methotrexate
+hoạt động bằng cách ức chế enzym dihydrofolate reductase, từ đó ngăn chặn quá trình tổng hợp
+dna
+và rna, ức chế miễn dịch và chống tăng sinh tế bào.
+thuốc được chỉ định trong điều trị viêm khớp dạng thấp, vảy nến, lupus ban đỏ, viêm khớp dạng thấp.
+thuốc methotrexate
+chống chỉ định
+có thai và cho con bú
+suy gan, suy thận nặng.
+liều lượng
+liều uống và tiêm đều bắt đầu từ 5-10mg/tuần, duy trì cố định 1 ngày trong tuần, sau đó tăng liều lên 20mg/tuần nếu không có sự đáp ứng tốt.
+bổ sung thêm
+acid folic
+5mg/ ngày x 3 ngày trong tuần.
+tác dụng phụ
+mệt mỏi, loét miệng, rụng tóc, đau bụng, tiêu chảy, buồn nôn, viêm dạ dày,
+khó thở
+.
+5.4 thuốc mycophenolate mofetil chống thải ghép
+mycophenolate mofetil
+chuyển hóa thành chất có thể ức chế mạnh enzyme
+inosine monophosphate
+dehydrogenase, cần thiết cho sự tổng hợp purine ở tế bào lympho t và b, do đó làm giảm sự tăng sinh của các tế bào miễn dịch.
+thuốc được chỉ định điều trị thể nặng của
+lupus ban đỏ hệ thống
+thể nặng, viêm mạch, viêm cầu thận.
+thuốc mycophenolate mofetil
+liều uống từ 1 - 3 g/ngày chia 2 lần, uống trong bữa ăn.
+tác dụng phụ thường gặp như tiêu chảy, đau bụng, buồn nôn, đau đầu, tăng nhiễm trùng, giảm tiểu cầu, thiếu máu, ung thư da.
+6
+kháng thể ức chế miễn dịch
+các kháng thể dùng ức chế miễn dịch gồm kháng thể đơn dòng và kháng thể đa dòng.
+kháng thể ức chế miễn dịch
+6.1 kháng thể đa dòng
+kháng thể đa dòng được chiết xuất từ huyết thanh người hoặc động vật đã được kích thích kháng nguyên.
+kháng thể đa dòng thường gặp như globulin kháng tế bào lympho có nguồn gốc từ ngựa hoặc thỏ, có khả năng gắn vào tế bào t làm giảm chức năng của chúng, phòng ngừa và điều trị các bệnh thải ghép thận, suy tuỷ xương.
+tác dụng phụ
+phản ứng dị ứng, nhiễm trùng, giảm tiểu cầu, sốt, ớn lạnh, đau khớp, huyết áp cao hoặc thấp.
+6.2 kháng thể đơn dòng
+kháng thể đơn dòng là các kháng thể được sản xuất trong phòng thí nghiệm và có khả năng nhắm mục tiêu cụ thể, có thể là một loại protein hoặc tế bào nào đó trong hệ thống miễn dịch làm ngăn chặn yếu tố gây viêm và tiêu diệt tế bào b hoặc t. các thuốc nhóm này được sử dụng phổ biến như anti - cd20, anti - cd 52, anti - tnf - α.
+anti - cd20 (
+rituximab
+) là các kháng thể đơn dòng này nhắm vào cd20, một protein được tìm thấy trên bề mặt của tế bào b, loại tế bào quan trọng trong hệ miễn dịch.
+thuốc được sử dụng trong điều trị bệnh viêm khớp dạng thấp, lupus ban đỏ hệ thống, viêm mạch máu, đồng thời điều trị nhiều loại ung thư như lymphoma không hodgkin, bạch cầu dòng lympho mạn tính (cll), lymphoma tế bào b.
+anti - cd 52 (alemtuzumab) gắn vào cd52 trên bề mặt các tế bào lympho (tế bào t và b), dẫn đến việc phá hủy các tế bào này thông qua các cơ chế miễn dịch.
+được sử dụng điều trị một số bệnh lý miễn dịch như đa xơ cứng, viêm thận tự miễn, bạch cầu lympho mạn tính.
+anti - tnf - α gắn kết với tnf-α trong cơ thể, ngăn cản tnf-α tương tác với thụ thể của nó trên bề mặt tế bào làm giảm hoạt động viêm và các tổn thương mô do viêm.
+thuốc chỉ định trong bệnh tự miễn như viêm khớp dạng thấp, viêm loét đại tràng, lupus ban đỏ hệ thống,
+viêm cột sống dính khớp
+, bệnh crohn…
+tác dụng phụ
+thường gặp các triệu chứng dễ bị nhiễm trùng, phản ứng dị ứng, rò rỉ thuốc trong tiêm truyền, mệt mỏi, đau đầu, phát ban, độc tính trên gan và thận.
+7
+tác dụng phụ của thuốc ức chế miễn dịch
+sử dụng thuốc ức chế miễn dịch có thể gặp nhiều tác dụng phụ từ nhẹ đến nghiêm trọng, dưới đây là các tác dụng không mong muốn phổ biến:
+7.1 nguy cơ nhiễm trùng
+do ức chế hệ miễn dịch nên người sử dụng thuốc có thể dễ bị mắc phải tình trạng nhiễm trùng do virus, vi khuẩn và nấm cao hơn người bình thường.
+các nhiễm khuẩn thường gặp như nhiễm khuẩn vết thương, nhiễm khuẩn phổi, viêm đường tiết niệu, virus herpes, cúm.
+trường hợp bệnh nhân điều trị bệnh lâu dài, nên tiêm phòng vaccine cúm, vaccine phế cầu hàng năm , không dùng vắc xin sống giảm độc lực như varicella, sởi… khi điều trị.
+7.2 nguy cơ gây ung thư
+thuốc gây ra các rối loạn tăng sinh tế bào miễn dịch nên dùng lâu dài có thể tăng nguy cơ phát triển ung thư, đặc biệt là
+ung thư cổ tử cung
+, ung thư da.
+các bệnh tự miễn có thể tăng nguy cơ ung thư như viêm da cơ, viêm đa cơ, viêm khớp dạng thấp, lupus ban đỏ hệ thống...
+7.3 giảm số lượng tế bào máu
+một số thuốc có thể làm giảm số lượng bạch cầu, tiểu cầu, hồng cầu, tăng nguy cơ thiếu máu và chảy máu.
+tạm dừng sử dụng thuốc ức chế miễn dịch khi bc giảm dưới 1,5 x 10^9/l.
+7.4 nguy cơ các bệnh về tim mạch
+một số thuốc như cyclosporine và corticosteroid có thể làm tăng huyết áp, gây nguy cơ bệnh tim mạch.
+corticosteroid và một số thuốc khác có thể làm tăng đường huyết và gây ra hoặc làm trầm trọng thêm bệnh tiểu đường.
+7.5 tổn thương gan và thận
+các thuốc như cyclosporine và tacrolimus, có thể gây độc cho thận hoặc gan khi sử dụng lâu dài.
+cần thực hiện các xét nghiệm đánh giá chức năng gan thận thường xuyên trước, trong và sau khi dùng thuốc.
+8
+lưu ý khi sử dụng thuốc ức chế miễn dịch
+trong quá trình điều trị bằng thuốc ức chế miễn dịch, cần phải lưu ý các điểm bên dưới để đảm bảo hiệu quả điều trị và giảm thiểu tác dụng phụ:
+liều lượng và thời gian dùng thuốc phải được thực hiện đúng theo hướng dẫn của bác sĩ.
+không tự ý ngưng thuốc đột ngột, vì có thể gây ra phản ứng thải ghép hoặc bùng phát bệnh tự miễn.
+cần kiểm tra thường xuyên để đánh giá hiệu quả điều trị và phát hiện sớm các tác dụng phụ.
+các xét nghiệm cần thực hiện như công thức máu, chức năng gan, thận, xét nghiệm đường huyết, lipid máu.
+thực hiện vệ sinh cá nhân tốt, hạn chế tiếp xúc với người bệnh truyền nhiễm, tiêm phòng đầy đủ trước khi sử dụng nhưng tránh tiêm các vắc-xin sống khi đang dùng thuốc ức chế miễn dịch.
+theo dõi các tác dụng phụ có thể xảy ra, và thông báo với bác sĩ các loại thuốc và thực phẩm chức năng đang sử dụng để tránh tương tác thuốc.
+ăn nhiều rau, trái cây, ngũ cốc nguyên hạt, giảm muối, đường và chất béo bão hòa, hạn chế rượu bia và thuốc lá, bổ sung
+canxi
+và
+vitamin d
+khi sử dụng glucocorticoid lâu dài.
+9
+kết luận
+thuốc ức chế miễn dịch là các thuốc làm giảm hoạt động của hệ thống miễn dịch được sử dụng trong điều trị bệnh tự miễn, viêm nhiễm hoặc để ngăn ngừa hiện tượng thải ghép sau cấy ghép nội tạng.
+việc lựa chọn thuốc ức chế miễn dịch cần dựa trên tình trạng bệnh và chỉ định cụ thể từ bác sĩ.
+10
+tài liệu tham khảo
+bộ y tế, ( ngày 2 tháng 10 năm 2014) hướng dẫn chẩn đoán và điều trị các bệnh về dị ứng - miễn dịch lâm sàng, trang 127 đến trang 132, bộ y tế.
+truy cập ngày 20 tháng 12 năm 2024.
+tác giả m suthanthiran, r e morris, t b strom (ngày đăng tháng 8 năm 1996)
+immunosuppressants: cellular and molecular mechanisms of action
+.
+pubmed.
+chuyên gia drugs.com,
+immunosuppressive agents
+.
+drugs.com.
+xem thêm chi tiết
+có tổng:
+20
+sản phẩm được tìm thấy
+sắp xếp theo
+giá cao đến thấp
+giá thấp đến cao
+bán chạy
+remsima 100mg
+liên hệ
+dạng bào chế:
+bột đông khô pha truyền
+đóng gói:
+hộp 1 lọ
+hoạt chất:
+infliximab
+tư vấn ngay
+azathioprin 50mg davipharm
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+azathioprin
+tư vấn ngay
+munora 100mg/ml
+liên hệ
+dạng bào chế:
+dung dịch uống
+đóng gói:
+hộp 1 lọ 50 ml
+hoạt chất:
+ciclosporin (cyclosporin, cyclosporin a)
+tư vấn ngay
+pv-tacrol 0.03% ointment
+liên hệ
+dạng bào chế:
+thuốc mỡ bôi ngoài da
+đóng gói:
+hộp 1 tuýp 30g
+hoạt chất:
+tacrolimus
+tư vấn ngay
+introcell 500
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+mycophenolate mofetil
+tư vấn ngay
+xcepto 5
+liên hệ
+dạng bào chế:
+viên nang cứng
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+tacrolimus
+tư vấn ngay
+advagraf 5mg
+liên hệ
+dạng bào chế:
+viên nang cứng phóng thích kéo dài
+đóng gói:
+hộp 5 vỉ x10 viên
+hoạt chất:
+tacrolimus
+tư vấn ngay
+graftac 5mg
+liên hệ
+dạng bào chế:
+viên nang cứng
+đóng gói:
+hộp 5 vỉ x 10 viên
+hoạt chất:
+tacrolimus
+tư vấn ngay
+graftac 0.5mg
+liên hệ
+dạng bào chế:
+viên nang cứng
+đóng gói:
+hộp 5 vỉ x 10 viên
+hoạt chất:
+tacrolimus
+tư vấn ngay
+advagraf 0.5mg
+liên hệ
+dạng bào chế:
+viên nang cứng phóng thích kéo dài
+đóng gói:
+hộp 5 vỉ x 10 viên
+hoạt chất:
+tacrolimus
+tư vấn ngay
+pufam-1
+liên hệ
+dạng bào chế:
+viên nang cứng
+đóng gói:
+hộp 1 vỉ x10 viên
+hoạt chất:
+tacrolimus
+tư vấn ngay
+intatacro 0.5
+liên hệ
+dạng bào chế:
+viên nang gelatine
+đóng gói:
+hộp 5 vỉ x 10 viên
+hoạt chất:
+tacrolimus
+tư vấn ngay
+intatacro 1
+liên hệ
+dạng bào chế:
+viên nang gelatine cứng
+đóng gói:
+hộp 1 vỉ x 10 viên
+hoạt chất:
+tacrolimus
+tư vấn ngay
+fotabe 1mg
+liên hệ
+dạng bào chế:
+viên nang cứng
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+tacrolimus
+tư vấn ngay
+solonic
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+prednisolone, lactose (lactose monohydrate, lactosum)
+tư vấn ngay
+airtaline 10mg
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+loratadine
+tư vấn ngay
+bfs-dexa 10mg
+liên hệ
+dạng bào chế:
+dung dịch tiêm
+đóng gói:
+hộp 10 ống x 1ml
+hoạt chất:
+dexamethasone
+tư vấn ngay
+ckdtacrobell 0.5mg
+liên hệ
+dạng bào chế:
+viên nang cứng
+đóng gói:
+hộp 1 túi x 5 vỉ x 10 viên
+hoạt chất:
+tacrolimus
+tư vấn ngay
+equoral 25mg
+liên hệ
+dạng bào chế:
+viên nang
+đóng gói:
+hộp 50 viên
+hoạt chất:
+ciclosporin (cyclosporin, cyclosporin a)
+tư vấn ngay
+methotrexate 2.5mg mercury pharma
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 2 vỉ x 12 viên
+hoạt chất:
+methotrexate
+tư vấn ngay
+hỏi đáp về chuyên mục (0 câu hỏi)
+khách hàng đánh giá
+(quy định duyệt bình luận)
+0
+/
+5
+0
+(
+0
+nhận xét)
+5
+0%
+4
+0%
+3
+0%
+2
+0%
+1
+0%
+chia sẻ nhận xét
+đánh giá và nhận xét

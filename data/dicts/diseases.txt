@@ -1,0 +1,102 @@
+Viêm phổi
+Cúm
+Viêm xoang
+Viêm họng
+Viêm dạ dày
+Loét dạ dày
+Trào ngược dạ dày-thực quản
+Viêm gan A
+Viêm gan B
+Viêm gan C
+Xơ gan
+Suy gan
+Suy thận
+Bệnh thận mạn
+Sỏi thận
+Viêm bàng quang
+Nhiễm trùng tiết niệu
+Tiểu đường tuýp 1
+Tiểu đường tuýp 2
+Rối loạn lipid máu
+Tăng huyết áp
+Hạ huyết áp
+Đột quỵ
+Đau tim
+Nhồi máu cơ tim
+Suy tim
+Loạn nhịp tim
+Tăng nhãn áp
+Đục thủy tinh thể
+Viêm kết mạc
+Viêm tai giữa
+Mất thính lực
+Hen phế quản
+COPD
+Viêm phế quản
+Ung thư vòm họng
+Ung thư phổi
+Ung thư vú
+Ung thư dạ dày
+Ung thư đại tràng
+Ung thư gan
+Ung thư tụy
+Ung thư buồng trứng
+Ung thư tử cung
+Ung thư tuyến tiền liệt
+Ung thư da
+Viêm khớp
+Viêm khớp dạng thấp
+Loãng xương
+Thoái hóa khớp
+Thoát vị đĩa đệm
+Đau lưng mãn tính
+Bệnh Parkinson
+Bệnh Alzheimer
+Rối loạn tâm thần phân liệt
+Trầm cảm
+Rối loạn lo âu
+Rối loạn ám ảnh cưỡng chế
+Tự kỷ
+Tăng động giảm chú ý (ADHD)
+Bệnh Lyme
+Viêm màng não
+Viêm não
+Bệnh Zona
+Sởi
+Sốt rét
+Sốt xuất huyết
+Virus Zika
+HIV/AIDS
+Nhiễm khuẩn huyết (sepsis)
+Viêm ruột thừa
+Hội chứng ruột kích thích
+Bệnh Crohn
+Viêm loét đại tràng
+Rối loạn chuyển hóa
+Bệnh tuyến giáp
+Cường giáp
+Suy giáp
+Bệnh Addison
+Hội chứng Cushing
+Bệnh tự miễn
+Thiếu máu
+Thiếu máu thiếu sắt
+Thiếu vitamin D
+Rối loạn đông máu
+Hemophilia
+Bệnh thalassemia
+Viêm dây thần kinh ngoại biên
+Đau thần kinh
+Bệnh cơ xương
+Chuột rút
+Mù lòa
+Viêm da cơ địa
+Chàm
+Vảy nến
+Bỏng
+Ngộ độc thực phẩm
+Nhiễm ký sinh trùng
+Rối loạn kinh nguyệt
+Vô sinh
+Tiền sản giật
+Tiền đờ tử cung (placenta previa)

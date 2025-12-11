@@ -1,0 +1,479 @@
+thuốc chống kết tập tiểu cầu là gì?
+phân loại và cơ chế tác dụng 11/2025
+
+cập nhật lần cuối:
+thứ tư, 05/11/2025 16:37 ch
+, 3 phút đọc
+nếu phát hiện nội dung không chính xác, vui lòng phản hồi thông tin cho chúng tôi
+tại đây
+1
+thuốc chống kết tập tiểu cầu là gì?
+thuốc chống kết tập tiểu cầu (thuốc kháng kết tập tiểu cầu) là thuốc sử dụng nhằm mục đích ngăn ngừa và/hoặc đảo ngược quá trình kết tập tiểu cầu trong huyết khối động mạch, ngăn cục máu đông hình thành, đặc biệt là trong các trường hợp
+nhồi máu cơ tim
+và đột quỵ do thiếu máu cục bộ.
+thuốc chống kết tập tiểu cầu
+2
+cơ chế thuốc kháng kết tập tiểu cầu
+hiện tượng kết tập tiểu cầu: tiểu cầu có khả năng làm đông máu.
+khi thành mạch bị tổn thương, tiểu cầu sẽ tới đó, hoạt hoá và bám vào các sợi
+collagen
+để phủ vết thương và giải phóng các yếu tố khiến fibrin gắn vào tiểu cầu, làm chúng kết tập và tạo cục máu đông.
+thuốc chống kết tập tiểu cầu có thể được phân loại dựa trên cơ chế tác dụng như sau:
+các thuốc ức chế kết tập tiểu cầu, bao gồm:
+aspirin và các thuốc ức chế cyclooxygenase liên quan
+thienopyridine đường uống như clopidogrel, ticagrelor và prasugrel
+thuốc ức chế glycoprotein tiểu cầu (ví dụ: abciximab, eptifibatide, tirofiban)
+thuốc đối kháng thụ thể protease hoạt hóa loại 1 (par-1) (ví dụ: vorapaxar)
+nhóm thuốc khác (ví dụ: dipyridamole – chất ức chế vận chuyển nucleoside và phosphodiesterase type 3 (pde3), cilostazol – cũng là chất ức chế pde3)
+2.1 aspirin
+aspirin
+là thuốc chống kết tập tiểu cầu đường uống được sử dụng phổ biến nhất.
+thuốc này có tác dụng ức chế không hồi phục enzyme cyclooxygenase (cox) trong chu trình tổng hợp prostaglandin (pgh2).
+prostaglandin này là tiền chất của thromboxane a2 (txa2) và pgi2.
+txa2 đóng vai trò kích thích kết tập tiểu cầu và co mạch, được tổng hợp chủ yếu nhờ cox-1; trong khi đó, pgi2 lại có tác dụng đối lập là ức chế kết tập tiểu cầu và giãn mạch, do cox-2 điều hòa.
+với liều thấp (75–150 mg/ngày), aspirin có thể ức chế gần như hoàn toàn cox-1, từ đó làm giảm đáng kể txa2.
+trong khi đó, để tác động đến cox-2, cần liều cao hơn.
+2.2 thienopyridine
+thienopyridine đường uống có khả năng ức chế chọn lọc sự kết tập tiểu cầu do
+adenosine
+diphosphate (adp) gây ra.
+nhóm thuốc này là tiền chất, được kích hoạt nhờ hệ enzym gan cyp450 để chuyển thành dạng hoạt động, sau đó ức chế không hồi phục thụ thể p2y12 trên tiểu cầu.
+trong số này, prasugrel là thuốc mạnh nhất, có thời gian khởi phát tác dụng nhanh và được chứng minh vượt trội hơn clopidogrel ở bệnh nhân đặt stent mạch vành.
+ngoài ra, cangrelor là một thuốc tiêm tĩnh mạch mới, đối kháng thụ thể p2y12 theo cơ chế hồi phục, khởi phát nhanh và mang lại hiệu quả ức chế tiểu cầu tốt hơn so với clopidogrel.
+2.3 thuốc ức chế glycoprotein tiểu cầu
+thuốc ức chế glycoprotein tiểu cầu hoạt động bằng cách ngăn chặn các thụ thể glycoprotein iib/iiia (gpiib/iiia) trên bề mặt tiểu cầu, từ đó làm giảm khả năng kết dính và kết tập của tiểu cầu.
+nhóm thuốc này được sử dụng phổ biến trong điều trị hội chứng mạch vành cấp, chủ yếu ở dạng tiêm tĩnh mạch và chỉ dùng ngắn hạn.
+2.4 khác
+dipyridamole
+là thuốc có đặc tính chống kết tập tiểu cầu và giãn mạch.
+cơ chế tác dụng là thông qua ức chế enzyme phosphodiesterase vòng (pde) trong tiểu cầu – enzyme này có vai trò phân hủy adenosine monophosphate (amp) thành 5’amp.
+khi enzyme bị ức chế, amp vòng nội bào sẽ tích tụ nhiều hơn, từ đó ức chế hoạt hóa tiểu cầu.
+đồng
+thời, dipyridamole còn ức chế hấp thu adenosine vào trong tiểu cầu, góp phần làm tăng thêm nồng độ amp vòng.
+cilostazol
+cũng được biết đến với các đặc tính giãn mạch, chống kết tập tiểu cầu và ức chế tăng sinh tế bào.
+thuốc có khả năng làm giảm sự tăng sinh quá mức của tế bào cơ trơn mạch máu và hiện tượng tăng sản nội mạc sau khi nội mô bị tổn thương.
+công thức một số thuốc chống kết tập tiểu cầu
+3
+chỉ định
+sau đây là danh sách các chỉ định của thuốc:
+hội chứng mạch vành cấp
+tính
+sau can thiệp động mạch vành qua da (pci) có đặt stent
+van tim cơ học kết hợp với warfarin
+đột quỵ thiếu máu cục bộ cấp tính
+can thiệp sau qua da bệnh động mạch ngoại biên
+đóng lỗ
+thông liên nhĩ
+(asd) bằng dụng cụ trong ít nhất 6 tháng
+đau thắt ngực ổn định
+phẫu thuật bắc cầu động mạch vành sau phẫu thuật ghép
+tăng tiểu cầu thiết yếu
+phòng ngừa ban đầu bệnh động mạch vành
+phòng ngừa ung thư ruột kết
+bệnh kawasaki
+bệnh thấp khớp cấp tính
+đóng ống động mạch sau mở (pda) trong 6 tháng đầu
+viêm màng ngoài tim
+cấp tính
+rung nhĩ
+có nguy cơ đột quỵ cao
+phòng ngừa chính bệnh huyết khối tắc mạch tĩnh mạch
+4
+tác dụng phụ
+sau đây là những tác dụng phụ phổ biến nhất liên quan đến thuốc:
+hen suyễn
+polyp mũi
+chảy máu
+đường tiêu hóa
+trên do viêm dạ dày mãn tính
+bầm tím
+tiểu máu
+chảy máu cam
+khó thở
+liên quan đến ticagrelor
+xuất huyết
+giảm tiểu cầu
+tác dụng phụ của thuốc chống kết tập tiểu cầu
+5
+chống chỉ định
+các chống chỉ định phổ biến nhất khi sử dụng thuốc như sau:
+giãn tĩnh mạch
+thực quản lớn
+đột quỵ gần đây trong vòng 2 năm
+tiền sử xuất huyết nội sọ
+giảm tiểu cầu đáng kể
+phẫu thuật lớn trong vòng 72 giờ
+quá mẫn cảm với thuốc
+chảy máu cấp tính có ý nghĩa lâm sàng
+bệnh thận giai đoạn cuối đang chạy thận nhân tạo
+xơ gan
+mất bù
+tăng huyết áp
+nặng với bp ​​trên 200/110 mmhg
+suy tim sung huyết là chống chỉ định sử dụng cilostazol
+6
+một số loại thuốc tiêu biểu
+6.1 aspirin (aspilets ec, aspirin - 100 traphaco,...)
+aspirin, hay còn gọi là
+acid acetylsalicylic
+, không chỉ có tác dụng giảm đau, hạ sốt và chống viêm, mà còn có tác dụng chống kết tập tiểu cầu và giảm nguy cơ mắc các biến cố tim mạch.
+6.1.1 dược động học
+khi uống, aspirin được hấp thu nhanh chóng ở cả dạ dày và ruột non
+nồng độ salicylate trong huyết tương đạt đỉnh trong khoảng 1-2 giờ sau khi dùng thuốc.
+50% đến 90% nồng độ điều trị bình thường của salicylate (chất chuyển hóa chính của aspirin) liên kết với protein huyết tương, đặc biệt là
+albumin
+.
+sự bài tiết salicylat xảy ra chủ yếu qua thận.
+thời gian bán hủy của salicylate nằm trong khoảng từ 3,5 đến 4,5 giờ.
+6.1.2 cơ chế tác dụng
+trong màng tiểu cầu có chứa nhiều enzyme cox-1 giúp chuyển hóa acid arachidonic thành thromboxan a2 (txa2) có tác dụng hoạt hóa và kết tập tiểu cầu.
+nhưng nội mạc mạch máu cũng rất giàu cox-1 và prostacyclin synthetase, là enzym tổng hợp pgi2 có tác dụng cô lập với txa2.
+vì vậy bình thường tiểu cầu lưu thông trong mạch máu mà không bị đông vón.
+aspirin ức chế enzyme cox-1 làm mất tác dụng của enzyme dẫn đến giảm tổng hợp txa2 của tiểu cầu làm tiểu cầu không kết tập được.
+một liều thấp aspirin khoảng 40-100mg/ngày có thể ức chế không phục hồi enzyme cox trong 7-10 ngày (một chu kỳ sống của tiểu cầu).
+6.1.3 chỉ định
+aspirin cũng được chỉ định cho nhiều mục đích khác do khả năng ức chế kết tập tiểu cầu.
+bao gồm:
+giảm nguy cơ tử vong do tim mạch ở những trường hợp nghi ngờ nhồi máu cơ tim (mi ) .
+giảm nguy cơ nhồi máu cơ tim không gây tử vong lần đầu ở bệnh nhân và giảm nguy cơ mắc bệnh và tử vong ở những trường hợp đau thắt ngực không ổn định và ở những người đã bị nhồi máu cơ tim trước đó .
+để giảm nguy cơ xảy ra các cơn thiếu máu cục bộ thoáng qua (tia) và ngăn ngừa nhồi máu não do xơ vữa huyết khối (kết hợp với các phương pháp điều trị khác).
+để ngăn ngừa huyết khối tắc mạch sau phẫu thuật thay khớp háng .
+để giảm sự kết dính của tiểu cầu với tiểu cầu sau phẫu thuật cắt bỏ nội mạc động mạch cảnh, hỗ trợ ngăn ngừa các cơn thiếu máu cục bộ thoáng qua (tia ) .
+được sử dụng cho những bệnh nhân đang chạy thận nhân tạo có chèn ống thông động tĩnh mạch bằng cao su silicon để ngăn ngừa huyết khối tại vị trí đặt.
+6.1.4 chống chỉ định
+hết sức thận trọng khi phối hợp aspirin với thuốc ức chế chống kết tập tiểu cầu khác và thuốc chống đông máu như heparin và dẫn xuất coumarin.
+6.1.5 tác dụng phụ
+tác dụng không mong muốn phổ biến nhất của aspirin cũng như nhóm nsaids nói chung là liên quan đến hệ tiêu hóa (nôn, buồn nôn, loét dạ dày tá tràng,...), thần kinh (mệt mỏi) và cầm máu (thiếu máu tan máu).
+6.1.6 chế phẩm và liều dùng
+chế phẩm có chứa hoạt chất aspirin
+liều dùng aspirin chống kết tập tiểu cầu để phòng và điều trị huyết khối động - tĩnh mạch thông thường là 75 - 100mg/ngày.
+trong một số trường hợp cấp tính có thể sử dụng một liều tải duy nhất < 325mg, sau đó duy trì bằng chế độ liều thông thường.
+có nhiều sản phẩm chứa hoạt chất aspirin với hàm lượng 81mg (
+thuốc chống đông máu aspirin 81mg
+)có sẵn trên thị trường, bao gồm: aspilets ec, aspirin - 100 traphaco, aspirin stella 81mg,...
+ngoài ra, có một số sản phẩm là sự kết hợp giữa aspirin hàm lượng 100mg và clopidogrel hàm lượng 75mg, nhằm mục đích làm tăng tác dụng chống đông máu.
+một số sản phẩm này bao gồm: clopias usp, duoplavin 75mg/100mg,...
+6.2 clopidogrel (duoplavin, plavix)
+clopidogrel
+đã được fda chấp thuận vào ngày 17 tháng 11 năm 1997.
+clopidogrel là thuốc chống kết tập tiểu cầu được sử dụng để ngăn ngừa cục máu đông trong bệnh mạch máu ngoại biên, bệnh động mạch vành và bệnh mạch máu não.
+các nghiên cứu đã chứng minh rằng clopidogrel vượt trội hơn aspirin trong việc giảm nguy cơ biến chứng tim mạch ở bệnh nhân mắc bệnh tim mạch và mang lại lợi ích bổ sung cho những bệnh nhân mắc hội chứng mạch vành cấp tính đã sử dụng aspirin.
+clopidogrel cũng được ưu tiên sử dụng hơn so với ticlopidin do nó có ít tác dụng phụ hơn.
+6.2.1 dược động học
+liều uống clopidogrel 75 mg được hấp thu 50% qua ruột.
+clopidogrel đều liên kết với protein huyết tương với tỷ lệ 98%.
+85-90% liều uống trải qua quá trình chuyển hóa lần đầu ở gan thành chất chuyển hóa axit cacboxylic không hoạt tính.
+clopidogrel được thải trừ qua cả nước tiểu và phân.
+thời gian bán hủy của clopidogrel là khoảng 6 giờ
+6.2.2 cơ chế tác dụng
+clopidogrel được chuyển hóa thành chất có hoạt tính nhờ carboxylesterase-1.
+đây là chất ức chế chọn lọc lên tiểu cầu liên kết với thụ thể p2y 12 adp trên tiểu cầu.
+liên kết này ngăn cản adp liên kết với thụ thể p2y 12 , kích hoạt phức hợp glycoprotein gp iib/iiia và kết tập tiểu cầu.
+6.2.3 chỉ định
+clopidogrel được chỉ định để giảm nguy cơ nhồi máu cơ tim cho bệnh nhân mắc hội chứng mạch vành cấp tính không st chênh lên (acs), bệnh nhân nhồi máu cơ tim st chênh lên và trong bệnh nhồi máu cơ tim, đột quỵ hoặc bệnh động mạch ngoại biên đã được xác định gần đây.
+phối hợp với aspirin để dự phòng sau can thiệp mạch vành, hội chứng mạch vành cấp.
+6.2.4 chống chỉ định
+mẫn cảm với clopidogrel
+đang có bệnh lý có tình trạng chảy máu (chảy máu nội sọ hay loét dạ dày-tá tràng,...)
+6.2.5 tác dụng phụ
+tác dụng không mong muốn thường gặp nhất của clopidogrel là xuất huyết (ở bất kỳ vị trí nào).
+ngoài ra có khoảng 27% người dùng có báo cáo xảy ra rối loạn tiêu hóa sau dùng thuốc (chán ăn, đau bụng, nôn,...).
+6.2.6 chế phẩm và liều dùng
+chế phẩm có chứa clopidogrel
+liều dùng:
+uống liều duy nhất 75mg/ngày để dự phòng kết tập tiểu cầu.
+trong trường hợp đau thắt ngực thể không ổn định có thể dùng một liều tải 300mg sau đó duy trì liều hàng ngày 75mg.
+clopidogrel được sản xuất dưới các tên thương hiệu khác nhau, trong đó được biết đến nhiều nhất là plavix với hàm lượng 75 clopidogrel.
+giá loại thuốc chống đông máu này vào khoảng 350.000đ/hộp 1 vỉ x 14 viên.
+ngoài ra, còn có một số sản phẩm khác chứa cùng hoạt chất, hàm lượng và dạng bào chế khác như: clopimed 75mg, ucyrin 75mg, meprostat 75mg,...
+một số thuốc chống kết tập tiểu cầu tiêu biểu
+7
+thuốc chống kết tập tiểu cầu kép
+7.1 định nghĩa
+liệu pháp chống tiểu cầu kép (dapt) là sự kết hợp giữa hai thuốc chống kết tập tiểu cầu, thường là aspirin và một thuốc ức chế thụ thể p2y12 như clopidogrel, prasugrel hoặc ticagrelor nhằm giảm nguy cơ biến cố huyết khối ở bệnh nhân mắc bệnh tim mạch
+xơ vữa động mạch
+.
+7.2 hiệu quả và thời gian điều trị dapt
+dapt ngắn hạn (1–6 tháng) có hiệu quả tương đương dapt dài hạn trong điều trị hội chứng vành cấp sau khi can thiệp động mạch vành qua da (pci), đặc biệt ở bệnh nhân nguy cơ chảy máu cao.
+dapt kéo dài hơn 12 tháng giúp giảm nguy cơ huyết khối stent, nhồi máu cơ tim và biến cố tim mạch, nhưng tăng nguy cơ chảy máu.
+ở bệnh nhân mắc bệnh động mạch vành ổn định, dapt kéo dài không mang lại lợi ích rõ rệt trong việc giảm đột quỵ hay tử vong do tim mạch.
+lưu ý: một trong những tác dụng phụ phổ biến của dapt là chảy máu, đặc biệt ở nhóm bệnh nhân có nguy cơ cao (người cao tuổi, có tiền sử đột quỵ, suy gan – thận, ung thư, thiếu máu, giảm tiểu cầu, hoặc dùng thuốc ảnh hưởng đến quá trình cầm máu).
+7.3 lựa chọn thuốc trong dapt
+aspirin là thuốc nền trong hầu hết các phác đồ dapt nhờ khả năng ức chế không hồi phục enzym cyclooxygenase-1 (cox-1), làm giảm sản xuất thromboxane a2 – một chất thúc đẩy kết tập tiểu cầu.
+clopidogrel là thuốc ức chế thụ thể p2y12 phổ biến nhất, nhưng hiệu quả có thể bị ảnh hưởng bởi các biến thể gen làm thay đổi chuyển hóa thuốc.
+prasugrel mạnh hơn và khởi phát tác dụng nhanh hơn clopidogrel, nhưng có nguy cơ chảy máu cao hơn, nhất là ở người già và bệnh nhân nhẹ cân.
+ticagrelor
+không phải tiền chất, có tác dụng nhanh và không phụ thuộc vào enzyme chuyển hóa gan.
+tuy nhiên, có thể gây khó thở và cần dùng hai lần mỗi ngày.
+indobufen, dipyridamole, cilostazol, và vorapaxar là các thuốc khác có thể được sử dụng trong một số tình huống đặc biệt hoặc để phối hợp trong phòng ngừa thứ phát.
+8
+phân biệt thuốc chống đông và thuốc kháng kết tập tiểu cầu
+xem thêm thuốc chống đông máu
+tại đây
+tiêu chí
+thuốc chống đông máu
+thuốc chống kết tập tiểu cầu
+khái niệm
+là nhóm thuốc ngăn chặn sự hình thành và phát triển của cục máu đông bằng cách ức chế các yếu tố đông máu trong huyết tương.
+là nhóm thuốc ngăn chặn sự kết dính và hoạt hóa của tiểu cầu, từ đó giảm nguy cơ hình thành cục máu đông trong động mạch.
+cơ chế tác dụng
+ức chế các yếu tố đông máu như thrombin, yếu tố xa, làm chậm quá trình hình thành fibrin và ngăn cản sự phát triển của cục máu đông.
+ức chế hoạt động của cyclooxygenase (cox) trong tiểu cầu, giảm tổng hợp thromboxan a2, hoặc ức chế thụ thể adp trên tiểu cầu, ngăn chặn sự kết dính và hoạt hóa của tiểu cầu.
+ví dụ thuốc phổ biến
+heparin
+(tiêm).
+warfarin (uống).
+dabigatran, rivaroxaban, apixaban, edoxaban
+aspirin.
+clopidogrel.
+prasugrel.
+ticagrelor.
+dipyridamole.
+đường dùng
+heparin: tiêm dưới da hoặc tĩnh mạch.
+warfarin và thuốc thế hệ mới: đường uống.
+chủ yếu đường uống; một số loại như thuốc ức chế glycoprotein iib/iiia được dùng qua đường tiêm tĩnh mạch trong môi trường bệnh viện.
+thuốc giải độc
+warfarin: vitamin k.
+heparin: protamine sulfate.
+doacs: idarucizumab (cho dabigatran), andexanet alfa (cho
+rivaroxaban
+và apixaban).
+hiện không có thuốc giải độc đặc hiệu; điều trị hỗ trợ trong trường hợp chảy máu.
+9
+tài liệu tham khảo
+1.
+sách dược lý học tập 2, nhà xuất bản y học, 2007, trang 120 - 122.
+2.
+dược thư quốc gia việt nam
+, hà nội, 2022, trang 241-243 và 481-484 .
+3.
+giáo trình dược lý học, trường đại học y dược hải phòng, 2020, trang 314 - 337.
+4.
+born g, patrono c (ngày đăng: tháng 1 năm 2006),
+antiplatelet drugs
+, ncbi.
+truy cập ngày 16 tháng 5 năm 2025.
+5.
+garcía-ropero và cộng sự (ngày đăng: tháng 4 năm 2020),
+direct oral anticoagulants and coronary artery disease: the debacle of the aspirin era?
+, journal of cardiovascular pharmacology.
+6.
+arshad muhammad iqbal và cộng sự, (ngày cập nhật: ngày 7 tháng 11 năm 2022),
+antiplatelet medications
+, ncbi.
+7.
+hafeez ul hassan virk và cộng sự, (ngày cập nhật: ngày 18 tháng 7 năm 2023), d
+ual antiplatelet therapy: a concise review for clinicians
+, mdpi.
+xem thêm chi tiết
+có tổng:
+103
+sản phẩm được tìm thấy
+sắp xếp theo
+giá cao đến thấp
+giá thấp đến cao
+bán chạy
+bv-ticalor 90mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+ticagrelor
+tư vấn ngay
+clopirin 75/100
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+aspirin (acid acetylsalicylic), clopidogrel
+tư vấn ngay
+clopirin 75/75
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 1 vỉ x 10 viên
+hoạt chất:
+aspirin (acid acetylsalicylic), clopidogrel
+tư vấn ngay
+clopidogrel 75mg pp.pharco
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+clopidogrel, manitol, acid stearic
+tư vấn ngay
+noclaud 100mg
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 4 vỉ x 14 viên
+hoạt chất:
+cilostazol
+tư vấn ngay
+platfree 75mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+clopidogrel
+tư vấn ngay
+tritelets 300mg
+liên hệ
+dạng bào chế:
+viên nang cứng
+đóng gói:
+hộp 6 vỉ x 10 viên
+hoạt chất:
+triflusal
+tư vấn ngay
+amnox
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+clopidogrel
+tư vấn ngay
+resbaté 75mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 1 vỉ x 14 viên
+hoạt chất:
+clopidogrel
+tư vấn ngay
+razugrel 5mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 1 vỉ x 10 viên
+hoạt chất:
+manitol, prasugrel
+tư vấn ngay
+plogrel 75mg
+liên hệ
+dạng bào chế:
+viên nang cứng
+đóng gói:
+hộp 03 vỉ x 10 viên
+hoạt chất:
+clopidogrel, manitol
+tư vấn ngay
+bestpirin 75mg
+liên hệ
+dạng bào chế:
+viên nén bao phim tan trong ruột
+đóng gói:
+hộp 2 vỉ x 30 viên
+hoạt chất:
+aspirin (acid acetylsalicylic)
+tư vấn ngay
+crybotas 50
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+cilostazol
+tư vấn ngay
+molantel 100
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 5 vỉ x 10 viên
+hoạt chất:
+cilostazol
+tư vấn ngay
+cilost 50mg
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+cilostazol
+tư vấn ngay
+nibixada 100mg
+liên hệ
+dạng bào chế:
+viên nén
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+cilostazol
+tư vấn ngay
+nibixada 50mg
+liên hệ
+dạng bào chế:
+viên nén không bao
+đóng gói:
+hộp 2 vỉ x 14 viên
+hoạt chất:
+cilostazol
+tư vấn ngay
+aspirin 81mg quapharco
+liên hệ
+dạng bào chế:
+viên nén bao phim tan trong ruột
+đóng gói:
+hộp 10 vỉ x 10 viên
+hoạt chất:
+aspirin (acid acetylsalicylic)
+tư vấn ngay
+beclopi 75mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 3 vỉ x 10 viên
+hoạt chất:
+clopidogrel, manitol
+tư vấn ngay
+jasugrel 5mg
+liên hệ
+dạng bào chế:
+viên nén bao phim
+đóng gói:
+hộp 2 vỉ × 14 viên
+hoạt chất:
+prasugrel
+tư vấn ngay
+hỏi đáp về chuyên mục (0 câu hỏi)
+khách hàng đánh giá
+(quy định duyệt bình luận)
+0
+/
+5
+0
+(
+0
+nhận xét)
+5
+0%
+4
+0%
+3
+0%
+2
+0%
+1
+0%
+chia sẻ nhận xét
+đánh giá và nhận xét
